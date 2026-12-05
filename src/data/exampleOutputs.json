@@ -1,0 +1,211 @@
+{
+  "4b9b2fe7-87": {
+    "runtime": "Python 3",
+    "output": "Practice target reached\nCheck finished"
+  },
+  "baa6d9d5-112": {
+    "runtime": "Python 3",
+    "stdin": "Asha\n15",
+    "output": "Your name: Score out of 20: Asha: 75.0%"
+  },
+  "81a4778d-126": {
+    "runtime": "Python 3",
+    "stdin": "Asha\n5",
+    "output": "Student name: Number of courses: Asha has 15 credits."
+  },
+  "ecc3e531-102": {
+    "runtime": "Python 3",
+    "stdin": "2.5\n4",
+    "output": "Width: Height: Area: 10.00"
+  },
+  "803b140d-92": {
+    "runtime": "Python 3",
+    "output": "Desk 1.1\nDesk 1.2\nDesk 1.3\nDesk 2.1\nDesk 2.2\nDesk 2.3"
+  },
+  "99bb6380-159": {
+    "runtime": "Python 3",
+    "output": "70.0"
+  },
+  "5f411a0c-75": {
+    "runtime": "Python 3",
+    "output": "1 1\n1 2\n1 3\n2 1\n2 2\n2 3"
+  },
+  "267b8e6b-140": {
+    "runtime": "Python 3",
+    "output": "{'subjects': ['IT', 'Python'], 'details': {'semester': 1}}"
+  },
+  "41f385d7-197": {
+    "runtime": "Python 3",
+    "output": "71.67"
+  },
+  "806d2799-180": {
+    "runtime": "Python 3",
+    "test": "print(factorial(3))",
+    "output": "6"
+  },
+  "b9ad6c43-247": {
+    "runtime": "Python 3",
+    "output": "{101: 75.0, 102: 65.0}"
+  },
+  "8ed65fdf-380": {
+    "runtime": "Python 3",
+    "setup": "marks.csv:\nname,mark\nAsha,70\nKiran,101\nMaya,absent",
+    "output": "Asha 70\nReview the mark for Kiran\nReview the mark for Maya"
+  },
+  "f5773031-220": {
+    "runtime": "Python 3",
+    "output": "1"
+  },
+  "d01cf6d7-296": {
+    "runtime": "Python 3",
+    "setup": "Matplotlib uses its noninteractive Agg backend for this print verification.",
+    "output": "       mean  count\ngroup             \nA      70.0      2\nB      75.0      1"
+  },
+  "ba8815b7-112": {
+    "runtime": "Python 3",
+    "output": "[2 5]\n3.5"
+  },
+  "ec9b5b06-367": {
+    "runtime": "Java 17",
+    "stdin": "5",
+    "output": "Number of courses: Credits: 15"
+  },
+  "247b9059-296": {
+    "runtime": "Java 17",
+    "test": "System.out.println(new Member().getName());\nSystem.out.println(new Member(\"Asha\").getName());",
+    "output": "Guest\nAsha"
+  },
+  "8cb5f897-314": {
+    "runtime": "Java 17",
+    "test": "Score a = new Score(50); Score b = a; b.setValue(70);\nSystem.out.println(a.getValue());",
+    "output": "70"
+  },
+  "31867b36-370": {
+    "runtime": "Java 17",
+    "output": "Exam"
+  },
+  "43666f60-260": {
+    "runtime": "Java 17",
+    "test": "System.out.println(Printable.valid(\"Lab report\"));\nnew Report().print();",
+    "output": "true\nLab report"
+  },
+  "61d0a6c3-554": {
+    "runtime": "Java 17",
+    "setup": "notes.txt contains two lines: BCA study session, then Unit complete.",
+    "output": "BCA study session\nUnit complete"
+  },
+  "4e71dc8c-264": {
+    "runtime": "Python 3",
+    "output": "False False False True\nFalse True False True\nTrue False False True\nTrue True True False"
+  },
+  "ae90cb2c-200": {
+    "runtime": "Python 3",
+    "output": "False False True True\nFalse True True True\nTrue False False True\nTrue True True True"
+  },
+  "f224fd06-216": {
+    "runtime": "Python 3",
+    "output": "[101, 102, 103, 104]\n[102]\n[101, 104]"
+  },
+  "7299a654-155": {
+    "runtime": "Python 3",
+    "test": "print(transitive([[1,1,0],[0,1,1],[0,0,1]]))",
+    "output": "False"
+  },
+  "1d7c1e54-170": {
+    "runtime": "Python 3",
+    "output": "24\n42\n21"
+  },
+  "d8f75cdb-192": {
+    "runtime": "Python 3",
+    "test": "print(adj)\nprint(matrix)",
+    "output": "[[1, 2], [0, 3], [0], [1]]\n[[0, 1, 1, 0], [1, 0, 0, 1], [1, 0, 0, 0], [0, 1, 0, 0]]"
+  },
+  "212a05fa-42": {
+    "runtime": "SPIM (MIPS)",
+    "setup": "The snippet is placed at main; the test prints $t2 and exits.",
+    "output": "12"
+  },
+  "17c09771-153": {
+    "runtime": "SPIM (MIPS)",
+    "setup": "The snippet is placed at main; the test prints $t1 and exits.",
+    "output": "55"
+  },
+  "5fa3a223-172": {
+    "runtime": "SQLite 3.40.1",
+    "setup": "marks starts with the three records (1, IT, 70), (2, IT, 80), and (1, Math, 60) from the worked example.",
+    "output": "student_id | mark\n2 | 80\n1 | 70"
+  },
+  "ca900764-281": {
+    "runtime": "SQLite 3.40.1",
+    "setup": "Fresh SQLite database.",
+    "output": "name | mark\nAsha | 70\nKiran | 80\nMaya | NULL"
+  },
+  "c5c4c1ab-361": {
+    "runtime": "SQLite 3.40.1",
+    "setup": "Fresh SQLite database.",
+    "output": "course | graded | mean_mark\nIT | 2 | 75.0"
+  },
+  "22154780-202": {
+    "runtime": "SQLite 3.40.1",
+    "setup": "marks starts with the three records (1, IT, 70), (2, IT, 80), and (1, Math, 60) from the worked example.",
+    "output": "student_id | course | mark\n2 | IT | 80\nAVG(mark)\n77.0"
+  },
+  "43da5f42-204": {
+    "runtime": "Python 3",
+    "test": "print(maximum([-4,-2,-9]))",
+    "output": "-2"
+  },
+  "4ea9617e-327": {
+    "runtime": "Python 3",
+    "test": "print(summarize([-4,-2,-9]))",
+    "output": "(-9, -2, -15, -5.0)"
+  },
+  "dfec98fc-446": {
+    "runtime": "C11 / GCC",
+    "stdin": "3 12 15.5 8",
+    "output": "12.00\n15.50\n8.00"
+  },
+  "0a701b0c-269": {
+    "runtime": "Python 3",
+    "test": "print(factorial(3))\nprint(fibonacci(4))",
+    "output": "6\n3"
+  },
+  "347898f0-326": {
+    "runtime": "Python 3",
+    "test": "print(gcd(48,18))\nprint(list(hanoi(3,'A','B','C')))",
+    "output": "6\n[('A', 'C'), ('A', 'B'), ('C', 'B'), ('A', 'C'), ('B', 'A'), ('B', 'C'), ('A', 'C')]"
+  },
+  "7d2fc018-234": {
+    "runtime": "Python 3",
+    "test": "from types import SimpleNamespace\na,b=SimpleNamespace(value='A'),SimpleNamespace(value='B')\na.next,b.next=b,a\nprint(circular_values(a))",
+    "output": "['A', 'B']"
+  },
+  "e36e39e2-368": {
+    "runtime": "Python 3",
+    "test": "head=Node('A',Node('B',Node('C')))\nhead=remove_first(head,'A')\nprint(head.value,head.next.value)",
+    "output": "B C"
+  },
+  "0c2febb3-453": {
+    "runtime": "Python 3",
+    "test": "print(bisect(lambda x:x*x-2,1,2))",
+    "output": "(1.4150390625, 9)"
+  },
+  "97ee2957-320": {
+    "runtime": "Python 3",
+    "test": "print(lagrange([0,1,2],[1,4,9],1.5))",
+    "output": "6.25"
+  },
+  "ccc374c8-161": {
+    "runtime": "Python 3",
+    "output": "(0.2, 1.2100000000000002)"
+  },
+  "bdde9f5b-544": {
+    "runtime": "Python 3",
+    "test": "for rule in ['trap','1/3','3/8']:\n    print(rule,integrate(lambda x:x*x,0,2,6,rule))",
+    "output": "trap 2.7037037037037033\n1/3 2.6666666666666665\n3/8 2.6666666666666665"
+  },
+  "aa49c41d-93": {
+    "runtime": "Rscript",
+    "output": "x\n2 4 6 \n1 2 1 \n[1] 4\n[1] 4\n[1] 1.632993\n[1] 9\n[1] 4"
+  }
+}

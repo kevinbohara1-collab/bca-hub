@@ -1,0 +1,839 @@
+{
+  "sourceFile": "BCA_Syllabus_Sem1-3.txt",
+  "sourceAvailable": false,
+  "coverageVerified": false,
+  "thresholds": {
+    "unitProseWordsMin": 2000,
+    "unitProseWordsMax": 3600,
+    "topicProseWordsMin": 300,
+    "topicProseWordsMax": 600
+  },
+  "note": "A length audit cannot prove syllabus coverage. Each unit must be editorially checked against the authoritative syllabus.",
+  "counts": {
+    "courses": 15,
+    "units": 91,
+    "unitsWithinLengthTarget": 0,
+    "unitsOutsideLengthTarget": 91,
+    "sectionsOutsideLengthTarget": 351
+  },
+  "courses": [
+    {
+      "course": "BCAC113",
+      "semester": 1,
+      "units": [
+        {
+          "unit": 1,
+          "title": "Fundamentals of computers",
+          "proseWords": 1129,
+          "withinRange": false,
+          "topics": 9,
+          "sectionIssues": 9
+        },
+        {
+          "unit": 2,
+          "title": "Internet, email, and social media",
+          "proseWords": 972,
+          "withinRange": false,
+          "topics": 8,
+          "sectionIssues": 8
+        },
+        {
+          "unit": 3,
+          "title": "Office applications and data presentation",
+          "proseWords": 664,
+          "withinRange": false,
+          "topics": 3,
+          "sectionIssues": 3
+        },
+        {
+          "unit": 4,
+          "title": "Multimedia and interaction",
+          "proseWords": 350,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        },
+        {
+          "unit": 5,
+          "title": "Artificial intelligence tools",
+          "proseWords": 360,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        },
+        {
+          "unit": 6,
+          "title": "Cybersecurity and digital citizenship",
+          "proseWords": 378,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        }
+      ]
+    },
+    {
+      "course": "BCAC114",
+      "semester": 1,
+      "units": [
+        {
+          "unit": 1,
+          "title": "Python basics and environment setup",
+          "proseWords": 900,
+          "withinRange": false,
+          "topics": 8,
+          "sectionIssues": 8
+        },
+        {
+          "unit": 2,
+          "title": "Control flow and looping",
+          "proseWords": 731,
+          "withinRange": false,
+          "topics": 7,
+          "sectionIssues": 7
+        },
+        {
+          "unit": 3,
+          "title": "Functions and modular programming",
+          "proseWords": 885,
+          "withinRange": false,
+          "topics": 8,
+          "sectionIssues": 8
+        },
+        {
+          "unit": 4,
+          "title": "Python data structures",
+          "proseWords": 285,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        },
+        {
+          "unit": 5,
+          "title": "Exception handling and file operations",
+          "proseWords": 295,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        },
+        {
+          "unit": 6,
+          "title": "NumPy, Pandas, and Matplotlib",
+          "proseWords": 319,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        }
+      ]
+    },
+    {
+      "course": "BCAC115",
+      "semester": 1,
+      "units": [
+        {
+          "unit": 1,
+          "title": "Computer hardware and safe handling",
+          "proseWords": 954,
+          "withinRange": false,
+          "topics": 8,
+          "sectionIssues": 8
+        },
+        {
+          "unit": 2,
+          "title": "Microprocessors, firmware, and POST",
+          "proseWords": 921,
+          "withinRange": false,
+          "topics": 8,
+          "sectionIssues": 8
+        },
+        {
+          "unit": 3,
+          "title": "PC assembly and preventive maintenance",
+          "proseWords": 913,
+          "withinRange": false,
+          "topics": 8,
+          "sectionIssues": 8
+        },
+        {
+          "unit": 4,
+          "title": "Mobile device hardware and repair",
+          "proseWords": 364,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        },
+        {
+          "unit": 5,
+          "title": "Operating-system troubleshooting",
+          "proseWords": 359,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        },
+        {
+          "unit": 6,
+          "title": "Diagnostic tools and service documentation",
+          "proseWords": 360,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        }
+      ]
+    },
+    {
+      "course": "BCAM112",
+      "semester": 1,
+      "units": [
+        {
+          "unit": 1,
+          "title": "Logic and discrete structures",
+          "proseWords": 780,
+          "withinRange": false,
+          "topics": 5,
+          "sectionIssues": 5
+        },
+        {
+          "unit": 2,
+          "title": "Linear algebra for computing",
+          "proseWords": 946,
+          "withinRange": false,
+          "topics": 7,
+          "sectionIssues": 7
+        },
+        {
+          "unit": 3,
+          "title": "Combinatorics and recurrence relations",
+          "proseWords": 595,
+          "withinRange": false,
+          "topics": 4,
+          "sectionIssues": 4
+        },
+        {
+          "unit": 4,
+          "title": "Graph theory and traversal",
+          "proseWords": 347,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        },
+        {
+          "unit": 5,
+          "title": "Vectors and vector spaces",
+          "proseWords": 360,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        },
+        {
+          "unit": 6,
+          "title": "Linear programming and optimization",
+          "proseWords": 339,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        }
+      ]
+    },
+    {
+      "course": "BCAN111",
+      "semester": 1,
+      "units": [
+        {
+          "unit": 1,
+          "title": "नेपाली वर्णविन्यास",
+          "proseWords": 607,
+          "withinRange": false,
+          "topics": 6,
+          "sectionIssues": 6
+        },
+        {
+          "unit": 2,
+          "title": "नेपाली शब्दभण्डार",
+          "proseWords": 472,
+          "withinRange": false,
+          "topics": 3,
+          "sectionIssues": 3
+        },
+        {
+          "unit": 3,
+          "title": "वाक्यरचना, वाक्यान्तरण र संश्लेषण",
+          "proseWords": 500,
+          "withinRange": false,
+          "topics": 4,
+          "sectionIssues": 4
+        },
+        {
+          "unit": 4,
+          "title": "पठनबोध, बुँदाटिपोट र सङ्क्षेपीकरण",
+          "proseWords": 215,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        },
+        {
+          "unit": 5,
+          "title": "व्यावहारिक लेखन",
+          "proseWords": 234,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        },
+        {
+          "unit": 6,
+          "title": "अनुच्छेद र प्रतिवेदन लेखन",
+          "proseWords": 218,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        },
+        {
+          "unit": 7,
+          "title": "सन्दर्भपूर्ण सूचनाको रूपान्तरण",
+          "proseWords": 228,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        }
+      ]
+    },
+    {
+      "course": "BCAC123",
+      "semester": 2,
+      "units": [
+        {
+          "unit": 1,
+          "title": "Java foundations and program control",
+          "proseWords": 645,
+          "withinRange": false,
+          "topics": 5,
+          "sectionIssues": 5
+        },
+        {
+          "unit": 2,
+          "title": "Classes, objects, and encapsulation",
+          "proseWords": 737,
+          "withinRange": false,
+          "topics": 6,
+          "sectionIssues": 6
+        },
+        {
+          "unit": 3,
+          "title": "Inheritance and polymorphism",
+          "proseWords": 703,
+          "withinRange": false,
+          "topics": 6,
+          "sectionIssues": 6
+        },
+        {
+          "unit": 4,
+          "title": "Interfaces and abstract classes",
+          "proseWords": 289,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        },
+        {
+          "unit": 5,
+          "title": "Exceptions, files, and streams",
+          "proseWords": 283,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        }
+      ]
+    },
+    {
+      "course": "BCAC124",
+      "semester": 2,
+      "units": [
+        {
+          "unit": 1,
+          "title": "Mathematical logic",
+          "proseWords": 612,
+          "withinRange": false,
+          "topics": 5,
+          "sectionIssues": 5
+        },
+        {
+          "unit": 2,
+          "title": "Set theory",
+          "proseWords": 676,
+          "withinRange": false,
+          "topics": 5,
+          "sectionIssues": 5
+        },
+        {
+          "unit": 3,
+          "title": "Relations and functions",
+          "proseWords": 712,
+          "withinRange": false,
+          "topics": 5,
+          "sectionIssues": 5
+        },
+        {
+          "unit": 4,
+          "title": "Counting techniques",
+          "proseWords": 294,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        },
+        {
+          "unit": 5,
+          "title": "Graphs, trees, and recursion",
+          "proseWords": 327,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        }
+      ]
+    },
+    {
+      "course": "BCAC125",
+      "semester": 2,
+      "units": [
+        {
+          "unit": 1,
+          "title": "Computer systems and digital logic",
+          "proseWords": 790,
+          "withinRange": false,
+          "topics": 6,
+          "sectionIssues": 6
+        },
+        {
+          "unit": 2,
+          "title": "Data representation and computer arithmetic",
+          "proseWords": 873,
+          "withinRange": false,
+          "topics": 6,
+          "sectionIssues": 6
+        },
+        {
+          "unit": 3,
+          "title": "Instruction sets and assembly programming",
+          "proseWords": 812,
+          "withinRange": false,
+          "topics": 6,
+          "sectionIssues": 6
+        },
+        {
+          "unit": 4,
+          "title": "Register transfer and CPU organization",
+          "proseWords": 352,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        },
+        {
+          "unit": 5,
+          "title": "Control units, pipelining, and interrupts",
+          "proseWords": 372,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        },
+        {
+          "unit": 6,
+          "title": "Memory organization and hierarchy",
+          "proseWords": 382,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        },
+        {
+          "unit": 7,
+          "title": "I/O organization, buses, and parallel systems",
+          "proseWords": 351,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        }
+      ]
+    },
+    {
+      "course": "BCAE121",
+      "semester": 2,
+      "units": [
+        {
+          "unit": 1,
+          "title": "Grammar in context",
+          "proseWords": 1247,
+          "withinRange": false,
+          "topics": 10,
+          "sectionIssues": 10
+        },
+        {
+          "unit": 2,
+          "title": "Vocabulary for everyday communication",
+          "proseWords": 583,
+          "withinRange": false,
+          "topics": 4,
+          "sectionIssues": 4
+        },
+        {
+          "unit": 3,
+          "title": "Reading and critical thinking",
+          "proseWords": 575,
+          "withinRange": false,
+          "topics": 4,
+          "sectionIssues": 4
+        },
+        {
+          "unit": 4,
+          "title": "Listening and pronunciation",
+          "proseWords": 357,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        },
+        {
+          "unit": 5,
+          "title": "Writing paragraphs, emails, and short texts",
+          "proseWords": 328,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        },
+        {
+          "unit": 6,
+          "title": "Speaking, interviews, and presentations",
+          "proseWords": 345,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        }
+      ]
+    },
+    {
+      "course": "BCAM122",
+      "semester": 2,
+      "units": [
+        {
+          "unit": 1,
+          "title": "Limits and continuity",
+          "proseWords": 554,
+          "withinRange": false,
+          "topics": 3,
+          "sectionIssues": 3
+        },
+        {
+          "unit": 2,
+          "title": "Derivatives and differentiation rules",
+          "proseWords": 744,
+          "withinRange": false,
+          "topics": 5,
+          "sectionIssues": 5
+        },
+        {
+          "unit": 3,
+          "title": "Applications of derivatives",
+          "proseWords": 706,
+          "withinRange": false,
+          "topics": 4,
+          "sectionIssues": 4
+        },
+        {
+          "unit": 4,
+          "title": "Integration and its applications",
+          "proseWords": 363,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        },
+        {
+          "unit": 5,
+          "title": "Numerical computing",
+          "proseWords": 350,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        },
+        {
+          "unit": 6,
+          "title": "Sequences, series, and expansions",
+          "proseWords": 402,
+          "withinRange": false,
+          "topics": 3,
+          "sectionIssues": 3
+        }
+      ]
+    },
+    {
+      "course": "BCAC234",
+      "semester": 3,
+      "units": [
+        {
+          "unit": 1,
+          "title": "Introduction to database systems",
+          "proseWords": 879,
+          "withinRange": false,
+          "topics": 6,
+          "sectionIssues": 6
+        },
+        {
+          "unit": 2,
+          "title": "ER modelling and the relational model",
+          "proseWords": 1098,
+          "withinRange": false,
+          "topics": 8,
+          "sectionIssues": 8
+        },
+        {
+          "unit": 3,
+          "title": "Structured Query Language",
+          "proseWords": 775,
+          "withinRange": false,
+          "topics": 5,
+          "sectionIssues": 5
+        },
+        {
+          "unit": 4,
+          "title": "Functional dependencies and normalization",
+          "proseWords": 414,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        },
+        {
+          "unit": 5,
+          "title": "Transactions, concurrency, security, and recovery",
+          "proseWords": 447,
+          "withinRange": false,
+          "topics": 3,
+          "sectionIssues": 3
+        },
+        {
+          "unit": 6,
+          "title": "Distributed databases, NoSQL, and big data",
+          "proseWords": 413,
+          "withinRange": false,
+          "topics": 3,
+          "sectionIssues": 3
+        }
+      ]
+    },
+    {
+      "course": "BCAC235",
+      "semester": 3,
+      "units": [
+        {
+          "unit": 1,
+          "title": "Data types, algorithm design, and Big O",
+          "proseWords": 870,
+          "withinRange": false,
+          "topics": 4,
+          "sectionIssues": 4
+        },
+        {
+          "unit": 2,
+          "title": "Arrays, dynamic allocation, and recursion",
+          "proseWords": 769,
+          "withinRange": false,
+          "topics": 3,
+          "sectionIssues": 2
+        },
+        {
+          "unit": 3,
+          "title": "Singly, doubly, and circular linked lists",
+          "proseWords": 848,
+          "withinRange": false,
+          "topics": 4,
+          "sectionIssues": 4
+        },
+        {
+          "unit": 4,
+          "title": "Stacks, queues, and expression processing",
+          "proseWords": 389,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        },
+        {
+          "unit": 5,
+          "title": "Trees, graphs, and their algorithms",
+          "proseWords": 649,
+          "withinRange": false,
+          "topics": 3,
+          "sectionIssues": 3
+        },
+        {
+          "unit": 6,
+          "title": "Searching, sorting, and hashing",
+          "proseWords": 707,
+          "withinRange": false,
+          "topics": 3,
+          "sectionIssues": 3
+        }
+      ]
+    },
+    {
+      "course": "BCAE231",
+      "semester": 3,
+      "units": [
+        {
+          "unit": 1,
+          "title": "Foundations of communication",
+          "proseWords": 641,
+          "withinRange": false,
+          "topics": 3,
+          "sectionIssues": 3
+        },
+        {
+          "unit": 2,
+          "title": "Perceiving others and presenting oneself",
+          "proseWords": 683,
+          "withinRange": false,
+          "topics": 4,
+          "sectionIssues": 4
+        },
+        {
+          "unit": 3,
+          "title": "Verbal and nonverbal communication",
+          "proseWords": 778,
+          "withinRange": false,
+          "topics": 6,
+          "sectionIssues": 6
+        },
+        {
+          "unit": 4,
+          "title": "Technical communication",
+          "proseWords": 328,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        },
+        {
+          "unit": 5,
+          "title": "Listening for communication",
+          "proseWords": 331,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        },
+        {
+          "unit": 6,
+          "title": "Mass communication and media literacy",
+          "proseWords": 306,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        },
+        {
+          "unit": 7,
+          "title": "Intercultural communication",
+          "proseWords": 345,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        }
+      ]
+    },
+    {
+      "course": "BCAM233",
+      "semester": 3,
+      "units": [
+        {
+          "unit": 1,
+          "title": "Numerical analysis, error, and convergence",
+          "proseWords": 880,
+          "withinRange": false,
+          "topics": 6,
+          "sectionIssues": 6
+        },
+        {
+          "unit": 2,
+          "title": "Computation of roots",
+          "proseWords": 898,
+          "withinRange": false,
+          "topics": 6,
+          "sectionIssues": 6
+        },
+        {
+          "unit": 3,
+          "title": "Systems of linear algebraic equations",
+          "proseWords": 1209,
+          "withinRange": false,
+          "topics": 9,
+          "sectionIssues": 9
+        },
+        {
+          "unit": 4,
+          "title": "Interpolation at equal and unequal intervals",
+          "proseWords": 352,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        },
+        {
+          "unit": 5,
+          "title": "Ordinary and partial differential equations",
+          "proseWords": 361,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        },
+        {
+          "unit": 6,
+          "title": "Numerical differentiation and integration",
+          "proseWords": 341,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        }
+      ]
+    },
+    {
+      "course": "BCAS232",
+      "semester": 3,
+      "units": [
+        {
+          "unit": 1,
+          "title": "Collecting and presenting statistical data",
+          "proseWords": 827,
+          "withinRange": false,
+          "topics": 6,
+          "sectionIssues": 6
+        },
+        {
+          "unit": 2,
+          "title": "Analysis of univariate data",
+          "proseWords": 646,
+          "withinRange": false,
+          "topics": 4,
+          "sectionIssues": 4
+        },
+        {
+          "unit": 3,
+          "title": "Analysis of bivariate data",
+          "proseWords": 778,
+          "withinRange": false,
+          "topics": 5,
+          "sectionIssues": 5
+        },
+        {
+          "unit": 4,
+          "title": "Probability and conditional reasoning",
+          "proseWords": 329,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        },
+        {
+          "unit": 5,
+          "title": "Random variables and probability distributions",
+          "proseWords": 367,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        },
+        {
+          "unit": 6,
+          "title": "Statistical inference",
+          "proseWords": 390,
+          "withinRange": false,
+          "topics": 2,
+          "sectionIssues": 2
+        }
+      ]
+    }
+  ]
+}

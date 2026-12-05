@@ -1,0 +1,220 @@
+import { topic, type Subject } from "./types";
+
+export const advanced: Subject[] = [
+  {
+    id: "computer-networks",
+    title: "Computer Networks",
+    officialTitle: "Network and Data Communications",
+    code: "BCAC243",
+    semester: 4,
+    theme: "green",
+    art: "network",
+    description: "Follow the connections that let computers communicate.",
+    overview:
+      "Trace a message from one device to another. Distinguish the jobs of local switches, routers, IP addresses, and domain names.",
+    topics: [
+      topic(
+        "switches-and-routers",
+        "Switches and routers",
+        "A network connects devices so they can exchange data. Switches and routers connect different parts of that journey.",
+        "A typical Ethernet switch forwards frames inside a local network using MAC addresses. A router forwards IP packets between networks using a routing table. A home networking device often combines switching, routing, and wireless access in one enclosure.",
+        "Sending a file to a lab computer on the same local network may only need a switch. Opening a university website on a remote network also requires a router to forward traffic beyond the lab.",
+        [
+          "Which device forwards IP packets between different networks?",
+          ["A router", "A keyboard", "A basic Ethernet switch"],
+          0,
+          "A router chooses a next hop between networks using its routing information.",
+        ],
+      ),
+      topic(
+        "dns",
+        "How DNS works",
+        "The Domain Name System connects readable domain names with records that computers can use.",
+        "A client asks a resolver for a name. If a cached answer is unavailable, the resolver can follow referrals to an authoritative server. A and AAAA records contain IPv4 and IPv6 addresses. Cached answers expire according to their time to live.",
+        "Entering a university domain in a browser starts a name lookup. The returned address helps the browser connect to the server; DNS itself does not download the page content.",
+        [
+          "What is the main purpose of an A record?",
+          [
+            "To store page HTML",
+            "To encrypt the connection",
+            "To map a name to an IPv4 address",
+          ],
+          2,
+          "An A record provides an IPv4 address. Web content is transferred in a separate connection.",
+        ],
+      ),
+    ],
+  },
+  {
+    id: "software-engineering",
+    title: "Software Engineering",
+    officialTitle: "Software Engineering",
+    code: "BCAC354",
+    semester: 5,
+    theme: "green",
+    art: "layers",
+    description: "Plan, build, and test software that meets real needs.",
+    overview:
+      "Move from a problem statement to a reliable solution. Learn to write testable requirements and use different levels of testing to check your work.",
+    topics: [
+      topic(
+        "requirements",
+        "Understanding requirements",
+        "A requirement states a need or constraint the software must satisfy.",
+        "Functional requirements describe what the system does. Quality requirements describe properties such as performance or accessibility. A strong requirement is clear enough that someone can check whether the finished system satisfies it.",
+        "For a library app, 'a student can renew an eligible loan' is functional. 'The renewal result appears within two seconds for 95 percent of requests under the agreed load' is a measurable performance requirement.",
+        [
+          "Which statement is a functional requirement?",
+          [
+            "The response is under two seconds",
+            "Students can renew a loan",
+            "The page meets a contrast target",
+          ],
+          1,
+          "Renewing a loan describes a feature. Response time and contrast describe qualities of its implementation.",
+        ],
+      ),
+      topic(
+        "testing",
+        "Levels of software testing",
+        "Testing gathers evidence about how software behaves. Different test levels answer different questions.",
+        "Unit tests check small pieces in isolation. Integration tests check components working together. End-to-end tests exercise a complete user journey. Test normal, boundary, and invalid inputs; passing tests do not prove that no defects exist.",
+        "For course enrolment, test a capacity-checking function on its own, then check its database integration, then enrol a student through the interface and confirm the updated class list.",
+        [
+          "Which test checks a student's entire enrolment journey?",
+          ["A unit test", "A formatting check", "An end-to-end test"],
+          2,
+          "An end-to-end test verifies a complete workflow across the system's components.",
+        ],
+      ),
+    ],
+  },
+  {
+    id: "data-science",
+    title: "Data Science",
+    officialTitle: "Data Science",
+    code: "BCAC364",
+    semester: 6,
+    theme: "blue",
+    art: "chart",
+    description: "Turn everyday datasets into useful, evidence-based insights.",
+    overview:
+      "Prepare a dataset before interpreting it. Learn how to check data quality and choose a summary that represents the observations fairly.",
+    topics: [
+      topic(
+        "cleaning-data",
+        "Cleaning a dataset",
+        "Data cleaning identifies problems that could distort analysis, such as missing values, duplicate rows, and inconsistent units.",
+        "Start by checking the intended meaning and valid range of each column. Document changes instead of silently replacing values. A missing measurement is not the same as zero, and an unusual observation is not automatically an error.",
+        "A travel-time survey includes '30 min', '0.5 hours', and a blank. Convert the first two to the same unit. Keep the blank marked as missing unless you can justify an appropriate treatment.",
+        [
+          "A missing travel time should automatically be replaced with what?",
+          ["Zero minutes", "No automatic value", "The largest observed time"],
+          1,
+          "Choose a treatment based on the meaning and cause of missingness. Zero would invent an observation.",
+        ],
+      ),
+      topic(
+        "mean-and-median",
+        "Mean and median",
+        "The mean and median summarize the centre of a dataset in different ways.",
+        "The arithmetic mean is the sum divided by the number of observations. The median is the middle of the sorted data, averaging the two middle values when there is an even count. Extreme values can pull the mean away from a typical observation.",
+        "For study times of 20, 25, 30, 35, and 190 minutes, the mean is 60 minutes but the median is 30. The long final session makes the mean much larger than most sessions.",
+        [
+          "Which measure is usually less sensitive to a single extreme value?",
+          ["The median", "The mean", "The total"],
+          0,
+          "The median depends on the middle ranks, rather than the magnitude of every value.",
+        ],
+      ),
+    ],
+  },
+  {
+    id: "project-management",
+    title: "Project Management",
+    officialTitle: "Software Project Management",
+    code: "BCAM472",
+    semester: 7,
+    theme: "peach",
+    art: "plan",
+    description: "Keep a software project focused, realistic, and on track.",
+    overview:
+      "Break a project into manageable deliverables, then plan around uncertainty. Use a student team project to understand scope and risk.",
+    topics: [
+      topic(
+        "scope",
+        "Defining project scope",
+        "Scope sets the boundary of a project: the outcomes it promises and the work it does not include.",
+        "Agree on deliverables and acceptance criteria before estimating work. Decompose large outcomes into smaller tasks. When a requested change adds work, discuss its effect on schedule and resources instead of silently extending the original commitment.",
+        "A semester library prototype includes a searchable catalogue and loan records. Online payments are explicitly outside scope. Adding them later requires a new estimate and a team decision.",
+        [
+          "What is a useful first response to a major new feature request?",
+          [
+            "Add it without discussion",
+            "Delete the original plan",
+            "Assess its impact on scope, time, and resources",
+          ],
+          2,
+          "A change can be valuable, but the team should understand its cost and agree on the trade-off.",
+        ],
+      ),
+      topic(
+        "risks",
+        "Identifying project risks",
+        "A risk is an uncertain event that could affect a project objective. A problem that has already happened is an issue.",
+        "Describe each risk, estimate its likelihood and impact, and assign an owner. Mitigation reduces likelihood or impact before the event occurs. A contingency describes what to do if it happens.",
+        "A student team may lose internet access during a final demo. Preparing an offline sample dataset reduces the impact. Switching to a locally running version is the planned contingency.",
+        [
+          "Which item is a risk rather than an existing issue?",
+          [
+            "The demo server is currently down",
+            "The venue may lose internet access",
+            "The report was submitted yesterday",
+          ],
+          1,
+          "A possible future interruption is uncertain. A server that is already down is a current issue.",
+        ],
+      ),
+    ],
+  },
+  {
+    id: "cloud-computing",
+    title: "Cloud Computing",
+    officialTitle: "Cloud Computing and Digital Governance",
+    code: "BCAC482",
+    semester: 8,
+    theme: "violet",
+    art: "cloud",
+    description: "Understand cloud services, flexible capacity, and scaling.",
+    overview:
+      "Explore how computing resources can be provided on demand. Compare service models and understand how applications respond to changing demand.",
+    topics: [
+      topic(
+        "service-models",
+        "Cloud service models",
+        "Cloud service models differ in which layers the provider manages and which layers remain your responsibility.",
+        "Infrastructure as a Service provides resources such as virtual machines. Platform as a Service manages an application platform so you can deploy code. Software as a Service provides a complete application. In all models, customers retain responsibilities such as managing access to their data.",
+        "Renting a virtual machine and maintaining its operating system is IaaS. Deploying your app to a managed runtime is PaaS. Using hosted email without maintaining the application is SaaS.",
+        [
+          "Which model provides a complete application to its users?",
+          ["IaaS", "PaaS", "SaaS"],
+          2,
+          "SaaS delivers the application itself, rather than just infrastructure or a deployment platform.",
+        ],
+      ),
+      topic(
+        "scaling",
+        "Scaling and elasticity",
+        "Scaling changes a system's capacity. Elasticity adjusts that capacity as demand rises and falls.",
+        "Vertical scaling gives one machine more resources. Horizontal scaling adds more instances. Load balancing can distribute requests among instances. Elasticity is useful when demand varies, but applications must still handle shared state and database limits.",
+        "A results portal receives a burst of visitors on publication day. Adding web-server instances distributes the work. Removing extra instances after demand drops avoids paying for idle capacity.",
+        [
+          "Adding three web-server instances is an example of what?",
+          ["Horizontal scaling", "Vertical scaling", "Data normalization"],
+          0,
+          "Horizontal scaling changes the number of instances. Vertical scaling changes the resources of an individual instance.",
+        ],
+      ),
+    ],
+  },
+];

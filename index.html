@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1e3f8f" />
+    <style>
+      html {
+        background: #ffffff;
+        color-scheme: light;
+      }
+      html[data-theme="dark"] {
+        background: #0e1626;
+        color-scheme: dark;
+      }
+    </style>
+    <script>
+      (() => {
+        let theme = "light";
+        try {
+          if (localStorage.getItem("bca-theme") === "dark") theme = "dark";
+        } catch {
+          // Storage can be blocked; light stays the safe default.
+        }
+        document.documentElement.dataset.theme = theme;
+        const meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute("content", theme === "dark" ? "#0f1a30" : "#1e3f8f");
+      })();
+    </script>
+    <meta
+      name="description"
+      content="A focused BCA study space for Far Western University students in Nepal. Explore subject notes, worked examples, and practice questions by semester."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>BCA Hub | Far Western University Study Space</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

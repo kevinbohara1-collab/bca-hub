@@ -1,0 +1,265 @@
+.semesters-page {
+  padding-bottom: 40px;
+}
+.semester-intro {
+  padding-top: 12px;
+}
+.semester-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  padding: 11px 0;
+  border-block: 1px solid var(--line);
+}
+.semester-tabs a {
+  padding: 9px 15px;
+  border-radius: 6px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+  transition:
+    color 0.18s,
+    background 0.18s;
+}
+.semester-tabs a:hover,
+.semester-tabs a[aria-current="page"] {
+  background: var(--pale);
+  color: var(--primary-dark);
+}
+.course-picker-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 23px 0 10px;
+}
+.semesters-page .course-picker-heading h2 {
+  font-size: 23px;
+  font-weight: 750;
+  letter-spacing: -0.8px;
+}
+.course-picker-heading > span {
+  font-size: 12px;
+  color: var(--muted);
+}
+.semester-course-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 5px 18px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.semester-course-list > li {
+  min-width: 0;
+}
+.semester-course-choice {
+  min-height: 66px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 10px 8px;
+  border-bottom: 1px solid var(--line);
+  border-radius: 5px 5px 0 0;
+}
+a.semester-course-choice {
+  transition:
+    background 0.18s,
+    border-color 0.18s;
+}
+a.semester-course-choice:hover,
+.semester-course-choice.selected {
+  background: var(--surface);
+  border-color: var(--art-mid);
+}
+.semester-course-art {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 42px;
+  height: 35px;
+  color: var(--art-ink);
+}
+.semester-course-art .course-art {
+  width: 44px;
+  height: 34px;
+}
+.semester-course-name {
+  flex: 1;
+  min-width: 0;
+}
+.semester-course-name small {
+  display: block;
+  margin-bottom: 2px;
+  color: var(--art-ink);
+  font-size: 10px;
+  font-weight: 650;
+  letter-spacing: 0.7px;
+}
+.semester-course-name strong {
+  display: block;
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.45;
+  font-weight: 620;
+  overflow-wrap: anywhere;
+}
+.semester-course-choice > svg {
+  color: var(--art-ink);
+}
+.syllabus-course .semester-course-art {
+  opacity: 0.65;
+}
+.syllabus-course .syllabus-only {
+  color: var(--muted);
+  font-size: 10px;
+  white-space: nowrap;
+}
+.semester-reader {
+  margin-top: 31px;
+  padding-top: 25px;
+  border-top: 1px solid var(--line);
+}
+.semester-reader .sidebar-course > span {
+  overflow-wrap: anywhere;
+}
+.semester-reader .lesson-article {
+  overflow-wrap: anywhere;
+}
+.semester-subject-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  margin-top: 10px;
+}
+.semester-subject-actions a,
+.semester-subject-actions button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 0;
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 600;
+}
+.semester-subject-actions a:hover,
+.semester-subject-actions button:hover {
+  text-decoration: underline;
+}
+.semester-source {
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+}
+.unavailable-unit {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 20px;
+}
+.is-reading .course-picker-heading {
+  padding-top: 16px;
+}
+.is-reading .course-picker-heading h2 {
+  font-size: 18px;
+  letter-spacing: -0.5px;
+}
+.is-reading .semester-course-choice {
+  min-height: 54px;
+  padding-block: 6px;
+}
+
+@media (max-width: 1000px) {
+  .semester-course-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 3px 12px;
+  }
+  .semester-tabs {
+    gap: 3px;
+  }
+  .semester-tabs a {
+    padding-inline: 11px;
+    font-size: 12px;
+  }
+}
+@media (max-width: 650px) {
+  .semesters-page {
+    padding-bottom: 26px;
+  }
+  .semester-tabs {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    padding-block: 6px;
+  }
+  .semester-tabs a {
+    display: grid;
+    place-items: center;
+    min-height: 40px;
+    padding: 7px 2px;
+    font-size: 11.5px;
+  }
+  .semester-course-list {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+  .semester-course-choice,
+  .is-reading .semester-course-choice {
+    min-height: 48px;
+    gap: 9px;
+    padding: 7px 4px;
+  }
+  .semester-course-art {
+    width: 34px;
+    height: 29px;
+  }
+  .semester-course-art .course-art {
+    width: 34px;
+    height: 28px;
+  }
+  .semester-course-name strong {
+    font-size: 12.5px;
+  }
+  .semester-course-name small {
+    font-size: 9px;
+  }
+  .course-picker-heading {
+    padding: 17px 0 5px;
+  }
+  .course-picker-heading h2 {
+    font-size: 20px;
+  }
+  .course-picker-heading > span {
+    font-size: 10px;
+  }
+  .semester-reader {
+    margin-top: 17px;
+    padding-top: 0;
+    border: 0;
+  }
+  .semester-reader .outline-toggle {
+    min-height: 42px;
+  }
+  .semester-subject-actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .semester-subject-actions a,
+  .semester-subject-actions button {
+    min-height: 36px;
+  }
+  .semester-reader .outline-item {
+    min-height: 36px;
+  }
+  .semester-reader .note-prose pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+  .semesters-page .breadcrumbs {
+    row-gap: 4px;
+  }
+  .semesters-page .breadcrumbs > span {
+    max-width: 100%;
+  }
+}

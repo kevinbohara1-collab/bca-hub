@@ -1,0 +1,513 @@
+/* Shared site theme. Light is the default and never follows the device. */
+:root {
+  color-scheme: light;
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --surface-soft: #f9fafc;
+  --pale: #eef3fc;
+  --line: #e7e9ec;
+  --ink: #272c35;
+  --muted: #5f6671;
+  --primary: #1e3f8f;
+  --primary-dark: #142e6e;
+  --on-primary: #ffffff;
+  --on-inverse: #ffffff;
+  --focus: #849fd0;
+  --caption: #646a75;
+  --selection-bg: #d5e0f5;
+  --selection-ink: #263249;
+  --overlay: rgba(21, 28, 40, 0.55);
+  --shadow-soft: 0 10px 30px rgba(27, 45, 75, 0.08);
+  --logo-light: #7fa3dc;
+  --logo-deep: #142e6e;
+  --logo-mid: #24529a;
+  --logo-pale: #aac8ef;
+  --logo-light-2: #91b3e1;
+  --logo-dark: #163b78;
+  --hero-start: #eef3fc;
+  --hero-mid: #f5f8fe;
+  --hero-end: #e8f0fb;
+  --hero-ink: #272c35;
+  --hero-accent: #1e3f8f;
+  --success-bg: #eef7f1;
+  --success-ink: #285940;
+  --success-line: #b9d8c4;
+  --danger-bg: #fff2ef;
+  --danger-ink: #7d3734;
+  --danger-line: #e4bab3;
+  --warning-ink: #7a5a1f;
+  --code-bg: #111c2e;
+  --code-bar: #18263b;
+  --code-ink: #e6ecf7;
+  --code-muted: #b8c9e4;
+  --code-inline: #c5d8f7;
+  --media-bg: #ebedf1;
+  --scroll-thumb: #aab9d1;
+  --scroll-track: #f4f6f9;
+}
+
+/* Dark mode is enabled only by the explicit user choice. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0e1626;
+  --surface: #152238;
+  --surface-soft: #142033;
+  --pale: #1a2a45;
+  --line: #27395a;
+  --ink: #e6ecf7;
+  --muted: #9fb0cc;
+  --primary: #6f95e8;
+  --primary-dark: #8aa9f0;
+  --on-primary: #0f1a30;
+  --on-inverse: #ffffff;
+  --focus: #8aa9f0;
+  --caption: #9fb0cc;
+  --selection-bg: #2c4977;
+  --selection-ink: #f2f7ff;
+  --overlay: rgba(4, 9, 18, 0.72);
+  --shadow-soft: 0 12px 32px rgba(0, 0, 0, 0.32);
+  --logo-light: #8fb8ef;
+  --logo-deep: #8ebaf5;
+  --logo-mid: #558bd9;
+  --logo-pale: #e2eeff;
+  --logo-light-2: #7eabe6;
+  --logo-dark: #a5c9f4;
+  --hero-start: #101c30;
+  --hero-mid: #122039;
+  --hero-end: #152943;
+  --hero-ink: #f0f5fc;
+  --hero-accent: #8aa9f0;
+  --success-bg: #183528;
+  --success-ink: #bce2c9;
+  --success-line: #376b4d;
+  --danger-bg: #3a2028;
+  --danger-ink: #f5c5cb;
+  --danger-line: #73444f;
+  --warning-ink: #e8c99f;
+  --code-bg: #0b1423;
+  --code-bar: #18263b;
+  --code-ink: #e6ecf7;
+  --code-muted: #b8c9e4;
+  --code-inline: #c5d8f7;
+  --media-bg: #0f1a2b;
+  --scroll-thumb: #385070;
+  --scroll-track: #0e1626;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--ink);
+}
+
+input,
+select,
+textarea {
+  color-scheme: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: var(--selection-bg);
+  color: var(--selection-ink);
+}
+
+/* Theme control: 44px minimum tap target in both top bar and mobile menu. */
+.theme-toggle {
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--ink);
+  background: var(--surface);
+  transition: color 0.18s, background 0.18s, border-color 0.18s;
+}
+.theme-toggle:hover {
+  color: var(--primary);
+  border-color: var(--primary);
+  background: var(--pale);
+}
+.mobile-theme-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 7px;
+  padding: 10px 12px 5px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+.mobile-theme-toggle {
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 600;
+}
+.mobile-theme-toggle:hover {
+  background: var(--pale);
+  border-color: var(--primary);
+  color: var(--primary);
+}
+.theme-toggle-state {
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 500;
+}
+
+/* Keep a dark link/surface identity even if a legacy token was missed. */
+:root[data-theme="dark"] .site-header,
+:root[data-theme="dark"] .site-footer,
+:root[data-theme="dark"] .mobile-menu,
+:root[data-theme="dark"] .search-panel,
+:root[data-theme="dark"] .community-dialog,
+:root[data-theme="dark"] .photo-dialog {
+  background: var(--surface);
+  border-color: var(--line);
+  color: var(--ink);
+}
+:root[data-theme="dark"] .brand-name,
+:root[data-theme="dark"] h1,
+:root[data-theme="dark"] h2,
+:root[data-theme="dark"] h3 {
+  color: var(--ink);
+}
+:root[data-theme="dark"] .brand-name > span,
+:root[data-theme="dark"] .eyebrow,
+:root[data-theme="dark"] .text-link,
+:root[data-theme="dark"] .footer-links a:hover,
+:root[data-theme="dark"] .source-note a {
+  color: var(--primary);
+}
+:root[data-theme="dark"] .desktop-nav a,
+:root[data-theme="dark"] .footer-links a,
+:root[data-theme="dark"] .brand-subtitle,
+:root[data-theme="dark"] .footer-inner p,
+:root[data-theme="dark"] .breadcrumbs,
+:root[data-theme="dark"] .eyebrow-muted,
+:root[data-theme="dark"] .source-note,
+:root[data-theme="dark"] .source-note strong {
+  color: var(--muted);
+}
+:root[data-theme="dark"] .desktop-nav a.active,
+:root[data-theme="dark"] .mobile-menu a.active,
+:root[data-theme="dark"] .desktop-nav a:hover {
+  color: var(--primary);
+  background: var(--pale);
+}
+:root[data-theme="dark"] .skip-link {
+  background: var(--ink);
+  color: var(--bg);
+}
+:root[data-theme="dark"] .hero {
+  background: linear-gradient(112deg, var(--hero-start) 0%, var(--hero-mid) 55%, var(--hero-end) 100%);
+  border-color: var(--line);
+}
+:root[data-theme="dark"] .hero h1,
+:root[data-theme="dark"] .hero-eyebrow {
+  color: var(--hero-ink);
+}
+:root[data-theme="dark"] .hero h1 > span {
+  color: var(--hero-accent);
+}
+:root[data-theme="dark"] .hero-description {
+  color: var(--muted);
+}
+:root[data-theme="dark"] .hero-visual {
+  background: var(--surface);
+  border-color: var(--line);
+  box-shadow: var(--shadow-soft);
+}
+:root[data-theme="dark"] .button.secondary,
+:root[data-theme="dark"] .secondary {
+  background: var(--surface);
+  border-color: var(--line);
+  color: var(--ink);
+}
+:root[data-theme="dark"] .button.secondary:hover,
+:root[data-theme="dark"] .secondary:hover {
+  background: var(--pale);
+  border-color: var(--primary);
+  color: var(--primary);
+}
+:root[data-theme="dark"] .primary {
+  color: var(--on-primary);
+  background: var(--primary);
+  border-color: var(--primary);
+}
+:root[data-theme="dark"] .primary:hover {
+  color: var(--on-primary);
+  background: var(--primary-dark);
+  border-color: var(--primary-dark);
+}
+:root[data-theme="dark"] .search-trigger,
+:root[data-theme="dark"] .semester-select,
+:root[data-theme="dark"] .catalog-search {
+  background: var(--surface);
+  border-color: var(--line);
+  color: var(--muted);
+}
+:root[data-theme="dark"] .search-trigger:hover {
+  background: var(--pale);
+  border-color: var(--primary);
+}
+:root[data-theme="dark"] .search-trigger kbd,
+:root[data-theme="dark"] .esc-button {
+  color: var(--muted);
+  background: var(--bg);
+  border-color: var(--line);
+}
+:root[data-theme="dark"] .icon-button:hover {
+  background: var(--pale);
+}
+:root[data-theme="dark"] .toast {
+  color: var(--on-inverse);
+  background: var(--surface);
+  border-color: var(--line);
+  box-shadow: var(--shadow-soft);
+}
+:root[data-theme="dark"] .toast-check {
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+/* Course tints remain distinct while sharing the same navy foundation. */
+:root[data-theme="dark"] .theme-violet {
+  --surface: #162944;
+  --art-ink: #a9c9f5;
+  --art-mid: #698fbe;
+  --art-light: #31577f;
+  --art-pale: #1b3657;
+  --rule: #2b486b;
+}
+:root[data-theme="dark"] .theme-blue {
+  --surface: #152b47;
+  --art-ink: #9dc4ef;
+  --art-mid: #6f9ccf;
+  --art-light: #315b86;
+  --art-pale: #182f4a;
+  --rule: #2b486a;
+}
+:root[data-theme="dark"] .theme-green {
+  --surface: #172d27;
+  --art-ink: #a8d6ba;
+  --art-mid: #76b193;
+  --art-light: #365f4b;
+  --art-pale: #1a322a;
+  --rule: #2d5140;
+}
+:root[data-theme="dark"] .theme-peach {
+  --surface: #30271f;
+  --art-ink: #f0c594;
+  --art-mid: #d5a56f;
+  --art-light: #6c5136;
+  --art-pale: #352b21;
+  --rule: #574631;
+}
+
+/* Scrollbars follow the active theme. */
+:root {
+  scrollbar-color: var(--scroll-thumb) var(--scroll-track);
+}
+:root[data-theme="dark"] {
+
+}
+
+@media (max-width: 900px) {
+  .header-actions {
+    gap: 6px;
+  }
+}
+@media (max-width: 650px) {
+  .theme-toggle {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    min-height: 44px;
+  }
+  .mobile-theme-toggle {
+    min-height: 44px;
+  }
+}
+
+/* Explicit dark overrides for surfaces whose legacy tokens predate the
+   shared palette. These only apply after the user activates dark mode. */
+:root[data-theme="dark"] .hero {
+  --bg-fff: var(--surface);
+  --text-272c35: #f0f5fc;
+}
+:root[data-theme="dark"] .site-header,
+:root[data-theme="dark"] .site-footer,
+:root[data-theme="dark"] .mobile-menu {
+  background: var(--surface);
+  border-color: var(--line);
+}
+:root[data-theme="dark"] .search-trigger {
+  background: var(--pale);
+  color: var(--muted);
+  border-color: var(--line);
+}
+:root[data-theme="dark"] .semester-select,
+:root[data-theme="dark"] .community-search,
+:root[data-theme="dark"] .community-search input {
+  background: var(--surface);
+  color: var(--ink);
+  border-color: var(--line);
+}
+:root[data-theme="dark"] .secondary {
+  background: var(--surface);
+  color: var(--ink);
+  border-color: var(--line);
+}
+:root[data-theme="dark"] .theme-violet,
+:root[data-theme="dark"] .theme-blue,
+:root[data-theme="dark"] .theme-green,
+:root[data-theme="dark"] .theme-peach {
+  background: var(--surface);
+}
+:root[data-theme="dark"] .subject-card,
+:root[data-theme="dark"] .community-course {
+  background: var(--academic-tint);
+  border-color: var(--line);
+}
+:root[data-theme="dark"] .theme-violet {
+  --academic-tint: #162944;
+}
+:root[data-theme="dark"] .theme-blue {
+  --academic-tint: #152b47;
+}
+:root[data-theme="dark"] .theme-green {
+  --academic-tint: #172d27;
+}
+:root[data-theme="dark"] .theme-peach {
+  --academic-tint: #30271f;
+}
+:root[data-theme="dark"] .starter-section {
+  background: var(--surface-soft);
+  border-color: var(--line);
+}
+:root[data-theme="dark"] .starter-link strong {
+  color: var(--ink);
+}
+:root[data-theme="dark"] .starter-link small {
+  color: var(--muted);
+}
+:root[data-theme="dark"] .reader-sidebar {
+  background: var(--surface);
+  border-color: var(--line);
+}
+:root[data-theme="dark"] .worked-example {
+  background: var(--pale);
+  color: var(--ink);
+  border-color: var(--primary);
+}
+:root[data-theme="dark"] .worked-example .note-prose,
+:root[data-theme="dark"] .worked-example p {
+  color: var(--ink);
+}
+:root[data-theme="dark"] .knowledge-check {
+  background: var(--surface);
+  border-color: var(--line);
+}
+:root[data-theme="dark"] .quiz-choice {
+  background: var(--surface);
+  color: var(--ink);
+  border-color: var(--line);
+}
+:root[data-theme="dark"] .quiz-choice.chosen,
+:root[data-theme="dark"] .quiz-choice:hover {
+  background: var(--pale);
+  border-color: var(--primary);
+}
+:root[data-theme="dark"] .quiz-submit:disabled,
+:root[data-theme="dark"] .quiz-submit {
+  background: var(--pale);
+  color: var(--primary);
+  border-color: var(--line);
+}
+:root[data-theme="dark"] .code-result {
+  background: var(--success-bg);
+  color: var(--success-ink);
+  border-color: var(--success-line);
+}
+:root[data-theme="dark"] .note-prose p > code {
+  background: var(--pale);
+  color: var(--code-inline);
+}
+:root[data-theme="dark"] .sharing-privacy {
+  background: var(--pale);
+  border-color: var(--line);
+  color: var(--muted);
+}
+:root[data-theme="dark"] .community-dialog .dialog-header,
+:root[data-theme="dark"] .community-dialog .upload-footer {
+  background: var(--surface);
+  border-color: var(--line);
+}
+:root[data-theme="dark"] .community-dialog,
+:root[data-theme="dark"] .drop-zone,
+:root[data-theme="dark"] .drop-zone .button,
+:root[data-theme="dark"] .upload-field input,
+:root[data-theme="dark"] .upload-field-pair select {
+  background: var(--surface);
+  color: var(--ink);
+  border-color: var(--line);
+}
+:root[data-theme="dark"] .drop-zone {
+  background: var(--pale);
+}
+:root[data-theme="dark"] .photo-dialog,
+:root[data-theme="dark"] .photo-tools,
+:root[data-theme="dark"] .photo-filmstrip,
+:root[data-theme="dark"] .photo-top {
+  background: var(--surface);
+  color: var(--ink);
+}
+:root[data-theme="dark"] .photo-stage {
+  background: var(--media-bg);
+}
+:root[data-theme="dark"] .empty-icon,
+:root[data-theme="dark"] .note-skeleton {
+  background: var(--pale);
+}
+:root[data-theme="dark"] .search-panel,
+:root[data-theme="dark"] .result-icon {
+  background: var(--surface);
+}
+:root[data-theme="dark"] .search-result.selected,
+:root[data-theme="dark"] .search-result:hover {
+  background: var(--pale);
+}
+:root[data-theme="dark"] .mobile-theme-toggle,
+:root[data-theme="dark"] .theme-toggle {
+  background: var(--surface);
+  color: var(--ink);
+  border-color: var(--line);
+}

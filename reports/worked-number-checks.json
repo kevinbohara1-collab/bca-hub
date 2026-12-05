@@ -1,0 +1,746 @@
+[
+  {
+    "course": "BCAN111",
+    "unit": 7,
+    "claim": "20 of 40: percentage",
+    "computed": 50.0,
+    "expected": 50.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAN111",
+    "unit": 7,
+    "claim": "20 of 40: pie sector",
+    "computed": 180.0,
+    "expected": 180.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAN111",
+    "unit": 7,
+    "claim": "12 of 40: percentage",
+    "computed": 30.0,
+    "expected": 30.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAN111",
+    "unit": 7,
+    "claim": "12 of 40: pie sector",
+    "computed": 108.0,
+    "expected": 108.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAN111",
+    "unit": 7,
+    "claim": "8 of 40: percentage",
+    "computed": 20.0,
+    "expected": 20.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAN111",
+    "unit": 7,
+    "claim": "8 of 40: pie sector",
+    "computed": 72.0,
+    "expected": 72.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAC113",
+    "unit": 1,
+    "claim": "Unsigned binary 1011",
+    "computed": 11.0,
+    "expected": 11.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAC113",
+    "unit": 1,
+    "claim": "Marks calculator",
+    "computed": 80.0,
+    "expected": 80.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAC113",
+    "unit": 3,
+    "claim": "Sum of sample marks",
+    "computed": 45.0,
+    "expected": 45.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAC113",
+    "unit": 3,
+    "claim": "Average of sample marks",
+    "computed": 15.0,
+    "expected": 15.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAC113",
+    "unit": 3,
+    "claim": "12 out of revised maximum 25",
+    "computed": 48.0,
+    "expected": 48.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAC113",
+    "unit": 3,
+    "claim": "15 out of revised maximum 25",
+    "computed": 60.0,
+    "expected": 60.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAC113",
+    "unit": 3,
+    "claim": "18 out of revised maximum 25",
+    "computed": 72.0,
+    "expected": 72.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAC114",
+    "unit": 2,
+    "claim": "Missing marker excluded from mean",
+    "computed": 70.0,
+    "expected": 70.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAC114",
+    "unit": 3,
+    "claim": "Mean rounded to two decimals",
+    "computed": 71.67,
+    "expected": 71.67,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAC114",
+    "unit": 6,
+    "claim": "Record-weighted mean",
+    "computed": 71.66666666666667,
+    "expected": 71.66666666666667,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAC114",
+    "unit": 6,
+    "claim": "Unweighted group-mean average",
+    "computed": 72.5,
+    "expected": 72.5,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAC115",
+    "unit": 2,
+    "claim": "CPU A execution time in seconds",
+    "computed": 0.6666666666666666,
+    "expected": 0.6666666666666666,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAC115",
+    "unit": 2,
+    "claim": "CPU B execution time in seconds",
+    "computed": 0.5,
+    "expected": 0.5,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM112",
+    "unit": 2,
+    "claim": "Substitute x=2,y=1 into 2x+y",
+    "computed": 5.0,
+    "expected": 5.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM112",
+    "unit": 2,
+    "claim": "Substitute x=2,y=1 into x+y",
+    "computed": 3.0,
+    "expected": 3.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM112",
+    "unit": 3,
+    "claim": "Ordered officers chosen from six",
+    "computed": 120.0,
+    "expected": 120.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM112",
+    "unit": 3,
+    "claim": "Unordered committee chosen from six",
+    "computed": 20.0,
+    "expected": 20.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM112",
+    "unit": 3,
+    "claim": "Pair and representative from disjoint pools",
+    "computed": 40.0,
+    "expected": 40.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM112",
+    "unit": 3,
+    "claim": "T(16)=T(8)+1, base T(1)=1",
+    "computed": 5.0,
+    "expected": 5.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM112",
+    "unit": 4,
+    "claim": "Undirected degree sum",
+    "computed": 10.0,
+    "expected": 10.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM112",
+    "unit": 5,
+    "claim": "Normalized vector squared length",
+    "computed": 1.0,
+    "expected": 1.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM112",
+    "unit": 5,
+    "claim": "Volume of perpendicular triple",
+    "computed": 6.0,
+    "expected": 6.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM112",
+    "unit": 6,
+    "claim": "Linear objective at optimal feasible vertex",
+    "computed": 10.0,
+    "expected": 10.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM112",
+    "unit": 6,
+    "claim": "First gradient step",
+    "computed": 0.6000000000000001,
+    "expected": 0.6,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM112",
+    "unit": 6,
+    "claim": "Loss after first gradient step",
+    "computed": 5.76,
+    "expected": 5.76,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAC124",
+    "unit": 1,
+    "claim": "Three-Boolean truth table size",
+    "computed": 8.0,
+    "expected": 8.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAC124",
+    "unit": 2,
+    "claim": "Club members in at least one group",
+    "computed": 33.0,
+    "expected": 33.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAC124",
+    "unit": 2,
+    "claim": "Students in neither group",
+    "computed": 7.0,
+    "expected": 7.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAC124",
+    "unit": 4,
+    "claim": "Two-symbol codes with repetition",
+    "computed": 16.0,
+    "expected": 16.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAC124",
+    "unit": 5,
+    "claim": "Moves for three disks",
+    "computed": 7.0,
+    "expected": 7.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAC125",
+    "unit": 2,
+    "claim": "Fixed-width representation of -5 plus 7",
+    "computed": 2.0,
+    "expected": 2.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAC125",
+    "unit": 2,
+    "claim": "Hex representation of 25",
+    "computed": 25.0,
+    "expected": 25.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAC125",
+    "unit": 2,
+    "claim": "Octal representation of 25",
+    "computed": 25.0,
+    "expected": 25.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAC125",
+    "unit": 3,
+    "claim": "Word address of index three",
+    "computed": 1012.0,
+    "expected": 1012.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAC125",
+    "unit": 5,
+    "claim": "Four instructions through five ideal stages",
+    "computed": 8.0,
+    "expected": 8.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAC125",
+    "unit": 6,
+    "claim": "Address page number",
+    "computed": 74565.0,
+    "expected": 74565.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAC125",
+    "unit": 6,
+    "claim": "Address page offset",
+    "computed": 2748.0,
+    "expected": 2748.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAC125",
+    "unit": 6,
+    "claim": "Average memory access time (ns)",
+    "computed": 5.0,
+    "expected": 5.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAC125",
+    "unit": 6,
+    "claim": "Amdahl speedup",
+    "computed": 1.6,
+    "expected": 1.6,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM122",
+    "unit": 2,
+    "claim": "First derivative of (x^2+1)/x at 2",
+    "computed": 0.75,
+    "expected": 0.75,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM122",
+    "unit": 3,
+    "claim": "Maximum area at x=5",
+    "computed": 25.0,
+    "expected": 25.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM122",
+    "unit": 3,
+    "claim": "Local maximum x^3-3x at -1",
+    "computed": 2.0,
+    "expected": 2.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM122",
+    "unit": 3,
+    "claim": "Local minimum x^3-3x at 1",
+    "computed": -2.0,
+    "expected": -2.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM122",
+    "unit": 4,
+    "claim": "Substitution definite integral",
+    "computed": 3.75,
+    "expected": 3.75,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM122",
+    "unit": 4,
+    "claim": "Area: x minus x squared on [0,1]",
+    "computed": 0.16666666666666666,
+    "expected": 0.16666666666666666,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM122",
+    "unit": 4,
+    "claim": "Washer volume",
+    "computed": 0.41887902047863906,
+    "expected": 0.41887902047863906,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM122",
+    "unit": 5,
+    "claim": "Newton root step from 1.5",
+    "computed": 1.4166666666666667,
+    "expected": 1.4166666666666667,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM122",
+    "unit": 5,
+    "claim": "Two-interval trapezoid",
+    "computed": 3.0,
+    "expected": 3.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM122",
+    "unit": 5,
+    "claim": "Two-interval Simpson estimate",
+    "computed": 2.6666666666666665,
+    "expected": 2.6666666666666665,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM122",
+    "unit": 6,
+    "claim": "Degree-two exp approximation",
+    "computed": 1.105,
+    "expected": 1.105,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM122",
+    "unit": 6,
+    "claim": "Taylor error bounded by stated remainder",
+    "computed": 1.0,
+    "expected": 1.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM122",
+    "unit": 6,
+    "claim": "Infinite geometric sum",
+    "computed": 6.0,
+    "expected": 6.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAS232",
+    "unit": 2,
+    "claim": "mean",
+    "computed": 4.0,
+    "expected": 4.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAS232",
+    "unit": 2,
+    "claim": "median",
+    "computed": 4.0,
+    "expected": 4.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAS232",
+    "unit": 2,
+    "claim": "mode",
+    "computed": 4.0,
+    "expected": 4.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAS232",
+    "unit": 2,
+    "claim": "range",
+    "computed": 4.0,
+    "expected": 4.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAS232",
+    "unit": 2,
+    "claim": "population variance",
+    "computed": 2.0,
+    "expected": 2.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAS232",
+    "unit": 2,
+    "claim": "sample variance",
+    "computed": 2.6666666666666665,
+    "expected": 2.6666666666666665,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAS232",
+    "unit": 2,
+    "claim": "mean absolute deviation",
+    "computed": 1.0,
+    "expected": 1.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAS232",
+    "unit": 3,
+    "claim": "Least-squares slope",
+    "computed": 0.5,
+    "expected": 0.5,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAS232",
+    "unit": 3,
+    "claim": "Least-squares intercept",
+    "computed": 2.0,
+    "expected": 2.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAS232",
+    "unit": 3,
+    "claim": "Pearson r",
+    "computed": 0.5,
+    "expected": 0.5,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAS232",
+    "unit": 3,
+    "claim": "Residual at x=2",
+    "computed": 1.0,
+    "expected": 1.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAS232",
+    "unit": 4,
+    "claim": "Fault given flag",
+    "computed": 0.5,
+    "expected": 0.5,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAS232",
+    "unit": 4,
+    "claim": "P(R given club)",
+    "computed": 0.625,
+    "expected": 0.625,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAS232",
+    "unit": 5,
+    "claim": "Exactly two on-time submissions",
+    "computed": 0.3840000000000001,
+    "expected": 0.384,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAS232",
+    "unit": 5,
+    "claim": "At least one Poisson event in 20 minutes",
+    "computed": 0.6321205588285577,
+    "expected": 0.6321,
+    "tolerance": 0.0001
+  },
+  {
+    "course": "BCAS232",
+    "unit": 6,
+    "claim": "One-sample t with n=16 and s=8",
+    "computed": 1.0,
+    "expected": 1.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAS232",
+    "unit": 6,
+    "claim": "95% interval lower endpoint using stated critical value",
+    "computed": 47.738,
+    "expected": 47.738,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAS232",
+    "unit": 6,
+    "claim": "95% interval upper endpoint using stated critical value",
+    "computed": 56.262,
+    "expected": 56.262,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM233",
+    "unit": 1,
+    "claim": "L1 norm",
+    "computed": 7.0,
+    "expected": 7.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM233",
+    "unit": 1,
+    "claim": "L2 norm",
+    "computed": 5.0,
+    "expected": 5.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM233",
+    "unit": 2,
+    "claim": "Muller quadratic step",
+    "computed": 1.414213562373095,
+    "expected": 1.4142135623730951,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM233",
+    "unit": 2,
+    "claim": "Nine-halving midpoint bound",
+    "computed": 0.0009765625,
+    "expected": 0.0009765625,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM233",
+    "unit": 3,
+    "claim": "Central interpolation at 1.5",
+    "computed": 2.25,
+    "expected": 2.25,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM233",
+    "unit": 3,
+    "claim": "LU solution first equation",
+    "computed": 9.0,
+    "expected": 9.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM233",
+    "unit": 3,
+    "claim": "LU solution second equation",
+    "computed": 13.0,
+    "expected": 13.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM233",
+    "unit": 4,
+    "claim": "Interpolation from unequal nodes",
+    "computed": 5.0,
+    "expected": 5.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM233",
+    "unit": 5,
+    "claim": "Two Euler steps at h=.1",
+    "computed": 1.2100000000000002,
+    "expected": 1.21,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM233",
+    "unit": 5,
+    "claim": "Two second-order Taylor steps",
+    "computed": 1.221025,
+    "expected": 1.221025,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM233",
+    "unit": 5,
+    "claim": "Five-point Laplace centre",
+    "computed": 25.0,
+    "expected": 25.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM233",
+    "unit": 6,
+    "claim": "3/8 rule for x cubed",
+    "computed": 20.25,
+    "expected": 20.25,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAM233",
+    "unit": 6,
+    "claim": "Composite trapezoid, n=6",
+    "computed": 2.7037037037037037,
+    "expected": 2.7037037037037037,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAC234",
+    "unit": 3,
+    "claim": "IT mean after targeted update",
+    "computed": 77.0,
+    "expected": 77.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAC235",
+    "unit": 1,
+    "claim": "Unordered pairs for sixteen students",
+    "computed": 120.0,
+    "expected": 120.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAC235",
+    "unit": 2,
+    "claim": "Mean of three negative inputs",
+    "computed": -5.0,
+    "expected": -5.0,
+    "tolerance": 1e-10
+  },
+  {
+    "course": "BCAC235",
+    "unit": 5,
+    "claim": "Weight of the stated spanning tree",
+    "computed": 8.0,
+    "expected": 8.0,
+    "tolerance": 1e-10
+  }
+]

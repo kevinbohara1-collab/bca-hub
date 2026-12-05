@@ -1,0 +1,6 @@
+project_id = "bca-hub"
+
+# Public student contributions have no user JWT. This handler checks the
+# project's public API key, validates bytes, and enforces server-side quotas.
+[functions.upload-note]
+verify_jwt = false

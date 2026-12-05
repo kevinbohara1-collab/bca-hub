@@ -1,0 +1,317 @@
+[
+  {
+    "course": "BCAC114",
+    "unit": 1,
+    "language": "python",
+    "key": "4b9b2fe7-87",
+    "sourceSha256": "e6b5e566fc2f5b3dd16e37cf51e6dbff1e08c74e41cd2388c7ac69ab50f2471b"
+  },
+  {
+    "course": "BCAC114",
+    "unit": 1,
+    "language": "python",
+    "key": "baa6d9d5-112",
+    "sourceSha256": "d562e9ac30702e6131cbb475c033cdb9708b56ecd5bd5479633da95b814a6dc1"
+  },
+  {
+    "course": "BCAC114",
+    "unit": 1,
+    "language": "python",
+    "key": "81a4778d-126",
+    "sourceSha256": "e883e8c8272d983ff8c96cf3ad918d85244804edbc5e7a7d39e6d4147cc04494"
+  },
+  {
+    "course": "BCAC114",
+    "unit": 1,
+    "language": "python",
+    "key": "ecc3e531-102",
+    "sourceSha256": "c3224ae5b7b97e581f4abc8e98216cd339e88b49002842b827bf2450e7e32c62"
+  },
+  {
+    "course": "BCAC114",
+    "unit": 2,
+    "language": "python",
+    "key": "803b140d-92",
+    "sourceSha256": "60977604dc38be082b2cfe542a623c961f3b2d004264ef781b4147d618a80367"
+  },
+  {
+    "course": "BCAC114",
+    "unit": 2,
+    "language": "python",
+    "key": "99bb6380-159",
+    "sourceSha256": "188d968379a405695b8ec6020f8edc14932e4d1a4f4c89c93380a82a920c52ac"
+  },
+  {
+    "course": "BCAC114",
+    "unit": 2,
+    "language": "python",
+    "key": "5f411a0c-75",
+    "sourceSha256": "080bceda7747d7d4236e161001986d6a4ff7b3e767385f828fb0563914764897"
+  },
+  {
+    "course": "BCAC114",
+    "unit": 3,
+    "language": "python",
+    "key": "267b8e6b-140",
+    "sourceSha256": "3a5594d71ee4966f5b13a2a1908a1a017e23b436840b7fcef51d689ee2d8afcc"
+  },
+  {
+    "course": "BCAC114",
+    "unit": 3,
+    "language": "python",
+    "key": "41f385d7-197",
+    "sourceSha256": "d08587aacbe8cebdc1a9eee6613dcfb0c6d780e96a6604db0b39a443bb5d9891"
+  },
+  {
+    "course": "BCAC114",
+    "unit": 3,
+    "language": "python",
+    "key": "806d2799-180",
+    "sourceSha256": "84413dcec5295b41aa86a4df5358f158a5b93aa8198a1446729c488bb804f1ff"
+  },
+  {
+    "course": "BCAC114",
+    "unit": 4,
+    "language": "python",
+    "key": "b9ad6c43-247",
+    "sourceSha256": "fc9c1ca65713abaabed75f9c3a19b2100f8bae93bb69c42329bcd788ddf45d6c"
+  },
+  {
+    "course": "BCAC114",
+    "unit": 5,
+    "language": "python",
+    "key": "8ed65fdf-380",
+    "sourceSha256": "e733bdbb4b47e28d17599fb6773c4cfced7bc108ec7d3eb4b5e92b05d0f7624a"
+  },
+  {
+    "course": "BCAC114",
+    "unit": 5,
+    "language": "python",
+    "key": "f5773031-220",
+    "sourceSha256": "9b3d44b474b097f67ee2b9dbeae6b3cae75ea3d9760cb92c995a32b329e4ca49"
+  },
+  {
+    "course": "BCAC114",
+    "unit": 6,
+    "language": "python",
+    "key": "d01cf6d7-296",
+    "sourceSha256": "d9fc5ce6e780cebfc69b8819886ab8898c97d58109b50c285a7f3f5bc369af6a"
+  },
+  {
+    "course": "BCAC114",
+    "unit": 6,
+    "language": "python",
+    "key": "ba8815b7-112",
+    "sourceSha256": "e8297807bef07f92ca26c283c03ccdb1b294ed9b9ca76f32564640829292dc82"
+  },
+  {
+    "course": "BCAC123",
+    "unit": 1,
+    "language": "java",
+    "key": "ec9b5b06-367",
+    "sourceSha256": "8fa66ef5545ccab01221b4716d208a9b11821a072db3faea9c9dc643f0c79448"
+  },
+  {
+    "course": "BCAC123",
+    "unit": 2,
+    "language": "java",
+    "key": "247b9059-296",
+    "sourceSha256": "c6aaf81d6ace714cab09313355b9611216d48bcb779655f09bd77b1f2b9d6227"
+  },
+  {
+    "course": "BCAC123",
+    "unit": 2,
+    "language": "java",
+    "key": "8cb5f897-314",
+    "sourceSha256": "c0cfd9f75e329a74e2b8a302cfd2fcabebb9142e2a0ee9393e22987ceebfddb7"
+  },
+  {
+    "course": "BCAC123",
+    "unit": 3,
+    "language": "java",
+    "key": "31867b36-370",
+    "sourceSha256": "a990d635345f440b65b1a04246f5ca36ccabb29ba9bf0596a8088954f7539d65"
+  },
+  {
+    "course": "BCAC123",
+    "unit": 4,
+    "language": "java",
+    "key": "43666f60-260",
+    "sourceSha256": "31ffadfd03a1d335ec251909ad34d975910bb03f6baa04820f5eeebe60ec7bf9"
+  },
+  {
+    "course": "BCAC123",
+    "unit": 5,
+    "language": "java",
+    "key": "61d0a6c3-554",
+    "sourceSha256": "8e1758c555971b62cc04feaa4e1aa7a3badea001876c070d017ce017d9810d2e"
+  },
+  {
+    "course": "BCAC124",
+    "unit": 1,
+    "language": "python",
+    "key": "4e71dc8c-264",
+    "sourceSha256": "a9b348d1be528f4a59380351726b9c1e1f74fc066faec8c990972589228e51eb"
+  },
+  {
+    "course": "BCAC124",
+    "unit": 1,
+    "language": "python",
+    "key": "ae90cb2c-200",
+    "sourceSha256": "b22b823769ffdcc446f22a2d86ac44edf199ce3ae45f740496cb4fb6ca86e6ed"
+  },
+  {
+    "course": "BCAC124",
+    "unit": 2,
+    "language": "python",
+    "key": "f224fd06-216",
+    "sourceSha256": "0f617a9e45abb62601b63cae6e32ecf9fcb57c833d86707726a9ea219b6cb7ce"
+  },
+  {
+    "course": "BCAC124",
+    "unit": 3,
+    "language": "python",
+    "key": "7299a654-155",
+    "sourceSha256": "399dcced486d07d81bc984e9448da27585c86f65fcacbc4d51cce6e6af7739ef"
+  },
+  {
+    "course": "BCAC124",
+    "unit": 4,
+    "language": "python",
+    "key": "1d7c1e54-170",
+    "sourceSha256": "2e62313222a9af8332df4eaf204e2e4106f78d9092ef0e92a8940448e17cad43"
+  },
+  {
+    "course": "BCAC124",
+    "unit": 5,
+    "language": "python",
+    "key": "d8f75cdb-192",
+    "sourceSha256": "d2292a970510363b5170526fc8366b257931fc68c5351e9964e143be312ce175"
+  },
+  {
+    "course": "BCAC125",
+    "unit": 3,
+    "language": "text",
+    "key": "212a05fa-42",
+    "sourceSha256": "2dd7f2d988462f8203be711c28be728cbc841709a286275790ddf4a5f5fcc5ff"
+  },
+  {
+    "course": "BCAC125",
+    "unit": 3,
+    "language": "text",
+    "key": "17c09771-153",
+    "sourceSha256": "36607dbabc59a3c7cb5b00a7082feda906cf56257a82d9ba4174b32730fbb639"
+  },
+  {
+    "course": "BCAC234",
+    "unit": 3,
+    "language": "sql",
+    "key": "5fa3a223-172",
+    "sourceSha256": "5f14788195c25df193ba61b172c1e111ab9173694db12ff7969b5a7185fdbd8e"
+  },
+  {
+    "course": "BCAC234",
+    "unit": 3,
+    "language": "sql",
+    "key": "ca900764-281",
+    "sourceSha256": "f71d5f1bc7dc88c78c6e6732e1759e0a0e272715dfb26ba99e6d8a759145fca6"
+  },
+  {
+    "course": "BCAC234",
+    "unit": 3,
+    "language": "sql",
+    "key": "c5c4c1ab-361",
+    "sourceSha256": "ec6dfdb147522860b16b57977cc59eb45635a935e4b8630ac97480e1d924edfb"
+  },
+  {
+    "course": "BCAC234",
+    "unit": 3,
+    "language": "sql",
+    "key": "22154780-202",
+    "sourceSha256": "4c50084474c4b36b7b4851a33bac555265c47074115d2e238dad411f4b7ad07a"
+  },
+  {
+    "course": "BCAC235",
+    "unit": 1,
+    "language": "python",
+    "key": "43da5f42-204",
+    "sourceSha256": "92639ae931c26b426d62956bab79694e107742e802798c8b95b3aa1946d2cd36"
+  },
+  {
+    "course": "BCAC235",
+    "unit": 2,
+    "language": "python",
+    "key": "4ea9617e-327",
+    "sourceSha256": "5e44c7a466aa7b91506f8eb98079662e2388200496c480e70a0fcfdfcc3643a2"
+  },
+  {
+    "course": "BCAC235",
+    "unit": 2,
+    "language": "c",
+    "key": "dfec98fc-446",
+    "sourceSha256": "8429aa41f18c7733b1aa651c33ac9754050858dba242d2b0c34317d5bc06230e"
+  },
+  {
+    "course": "BCAC235",
+    "unit": 2,
+    "language": "python",
+    "key": "0a701b0c-269",
+    "sourceSha256": "d00f428f5d30964ec9f1fc250e7c2ab5eee07898c75d3cf284cc6ed26328fad2"
+  },
+  {
+    "course": "BCAC235",
+    "unit": 2,
+    "language": "python",
+    "key": "347898f0-326",
+    "sourceSha256": "33874a05d1bb8725676adf82e663438e762b5a7d0db9461d8fe43ebefd82a536"
+  },
+  {
+    "course": "BCAC235",
+    "unit": 3,
+    "language": "python",
+    "key": "7d2fc018-234",
+    "sourceSha256": "9db02ab946471824cfb1b87b2d4974f73158ca14d2ec095f2cec6c884d40a62e"
+  },
+  {
+    "course": "BCAC235",
+    "unit": 3,
+    "language": "python",
+    "key": "e36e39e2-368",
+    "sourceSha256": "b9702b7b0944f1d1b6f5170de1761bc5c43261402f44f0d1fc16465dd7020b38"
+  },
+  {
+    "course": "BCAM233",
+    "unit": 2,
+    "language": "python",
+    "key": "0c2febb3-453",
+    "sourceSha256": "baf174e8e1ea3962a89b60051766b5b9e065dad5d901b891e27ec62d52e0b56f"
+  },
+  {
+    "course": "BCAM233",
+    "unit": 4,
+    "language": "python",
+    "key": "97ee2957-320",
+    "sourceSha256": "646f706682aadd4f1166c7b2185931f0f6ab4dbcf03d8e677faa49650be60c4d"
+  },
+  {
+    "course": "BCAM233",
+    "unit": 5,
+    "language": "python",
+    "key": "ccc374c8-161",
+    "sourceSha256": "59ca9201e4722dda43259ffc130eda5c84f0287547f073b090223596abd064eb"
+  },
+  {
+    "course": "BCAM233",
+    "unit": 6,
+    "language": "python",
+    "key": "bdde9f5b-544",
+    "sourceSha256": "86f0087b4337fda22fd3351f5a9884af1e796fe2324a4f2dfff2de1d68475939"
+  },
+  {
+    "course": "BCAS232",
+    "unit": 2,
+    "language": "r",
+    "key": "aa49c41d-93",
+    "sourceSha256": "f8074a2d3112eea51c85240906e752b84378e901a699bb372f32bcb96139f966"
+  }
+]
