@@ -1,0 +1,1070 @@
+FAR WESTERN UNIVERSITY
+Faculty of Humanities and Social Sciences
+Bachelor of Computer Application (BCA) - Syllabus, Semesters I, II and III
+(Text transcribed from the supplied PDFs/scans. Obvious spelling typos fixed. Unit numbering tidied where the original was misnumbered.)
+CONTENTS
+SEMESTER I:  BCAN111 Nepali | BCAM112 Basic Mathematics I | BCAC113 Introduction to IT | BCAC114 Python Programming | BCAC115 Computer Hardware and Troubleshooting
+SEMESTER II: BCAC123 OOP with Java | BCAC124 Discrete Structure | BCAE121 English I | BCAM122 Basic Mathematics II | BCAC125 Computer Architecture and Organization
+SEMESTER III: BCAE231 English II | BCAS232 Probability and Statistics | BCAM233 Numerical Methods | BCAC234 Database Management System | BCAC235 Data Structure and Algorithm
+Common evaluation scheme for most T+P courses (100 points):
+Internal Assessment 40 + Practical Exam/Viva 20 + Semester (theory) Exam 40.
+Students must pass separately in internal assessment, external practical exam and semester examination.
+Practical Exam (20): Internal Evaluation 5 + External (Lab Report 5, Lab Exam 5, Viva 5).
+Course-specific differences are noted under each course.
+==================================================================
+SEMESTER I
+==================================================================
+------------------------------------------------------------------
+COURSE: Nepali - वर्णविन्यास, व्याकरण र लेखनकला/लेखनसिप
+(NOTE: the source PDF used the legacy "Preeti" font; this text is converted to Unicode Devanagari. Proofread against the original.)
+------------------------------------------------------------------
+विषय संकेत नं.: BCAN 111 | विषयको प्रकृति: सैद्धान्तिक (अनिवार्य नेपाली) | तह: स्नातक | क्रेडिट आवर: ३ | सत्र: पहिलो | जम्मा पाठघण्टा: ४८
+१. पाठ्यांश परिचय
+प्रस्तुत पाठ्यांश सुदूरपश्चिम विश्वविद्यालयअन्तर्गत स्नातक तहमा बि.सी.ए. कार्यक्रममा अध्ययनरत विद्यार्थीहरूमा नेपाली भाषाको मानक वर्णविन्यासको पहिचान र प्रयोग क्षमता विकास गर्न, नेपाली भाषाको व्याकरणसम्बन्धी आधारभूत ज्ञान अभिवृद्धि गरी त्यसका आधारमा लेखनसिपको विकास गर्न तयार पारिएको हो। यसमा नेपाली भाषाको लेख्य वर्णविन्यास, शब्दभण्डार, वाक्यतत्त्वपरक रचना, वाक्यान्तरण र वाक्यसंश्लेषण, पठनबोध, बुँदाटिपोट र सङ्क्षेपीकरण, व्यावहारिक लेखन, अनुच्छेद र प्रतिवेदन लेखन तथा सन्दर्भपूर्ण सूचनाको रूपान्तरण क्षमताको विकास गर्ने पाठ्यसामग्रीहरू समावेश गरिएका छन्।
+२. उद्देश्य (यस पाठ्यांशको अध्ययनपश्चात् विद्यार्थीहरू निम्नलिखित कुरामा सक्षम हुनेछन्):
+१. लेख्य नेपालीको स्वरूप पहिल्याई मानक वर्णविन्यासको प्रयोग गर्न
+२. नेपाली भाषाका शब्दको स्रोत, वर्ग र निर्माण प्रक्रिया पहिल्याउन
+३. वाक्यतत्त्वको पहिचान गरी वाक्यको रचना गर्न, तिनको वाक्यान्तरण गर्न र विभिन्न वाक्यमा व्यक्त छोटो सङ्कथनलाई एकल वाक्यमा संश्लेषण गर्न
+४. नेपाली वाङ्मयका विविध क्षेत्रका गद्यांशहरू पढी तिनमा आधारित बोधप्रश्नहरूको उत्तर दिनुका साथै सम्बद्ध गद्यांशको बुँदाटिपोट र सङ्क्षेपीकरण गर्न
+५. विभिन्न प्रयोजनका लागि निर्धारित ढाँचामा आधारित व्यावहारिक लेखन गर्न
+६. विभिन्न शैलीमा अनुच्छेद रचना गर्न र विभिन्न प्रयोजनका प्रतिवेदन तयार गर्न
+७. तालिका, चित्राकृति (डायग्राम), रेखाचित्र (ग्राफ) र आरेखको सूचनालाई अनुच्छेदमा रूपान्तरण गर्न तथा अनुच्छेदमा रहेका सूचनालाई तालिका, चित्राकृति, आलेख र आरेखमा रूपान्तरण गर्न
+३. एकाइ विभाजन
+एकाइ १: वर्णविन्यास | एकाइ २: शब्दभण्डार | एकाइ ३: वाक्यतत्त्वपरक रचना, वाक्यान्तरण र वाक्यसंश्लेषण | एकाइ ४: पठनबोध, बुँदाटिपोट र सङ्क्षेपीकरण | एकाइ ५: व्यावहारिक लेखन | एकाइ ६: अनुच्छेद र प्रतिवेदन लेखन | एकाइ ७: सन्दर्भपूर्ण सूचनाको रूपान्तरण
+४. एकाइगत पाठ्यवस्तु विवरण
+एकाइ १: नेपाली वर्णविन्यास (पाठघण्टा ५)
+१.१ नेपाली शब्दहरूको वर्णविन्यास (ह्रस्वदीर्घ, श ष स, ब व, य ए, ज्ञ ग्य, क्ष छ, पदयोग, पदवियोग, चन्द्रबिन्दु, शिरबिन्दु र पञ्चमवर्ण, हलन्त र अजन्त तथा लेख्यचिह्नको प्रयोग र अभ्यास)
+एकाइ २: नेपाली शब्दभण्डार (पाठघण्टा ८)
+२.१ शब्दस्रोतगत वर्गीकरण (तत्सम, तद्भव र आगन्तुक)
+२.२ शब्दवर्ग: नाम, सर्वनाम, विशेषण, क्रिया, नामयोगी, क्रियायोगी, संयोजक, निपात र विस्मयादिबोधक
+२.३ शब्दनिर्माण प्रक्रिया: उपसर्ग, प्रत्यय, समास र द्वित्वद्वारा शब्दनिर्माण
+एकाइ ३: वाक्यतत्त्वपरक रचना, वाक्यान्तरण र वाक्यसंश्लेषण (पाठघण्टा १२)
+३.१ वाक्यतत्त्व: उद्देश्य र विधेय (उद्देश्यविस्तार तथा विधेयविस्तारसहित)
+३.२ वाक्यतत्त्वपरक रचना: लिङ्ग, वचन, पुरुष, आदर, काल, पक्ष, भाव, वाच्य तथा करण-अकरणका आधारमा सङ्गतिपूर्ण वाक्यरचनाको अभ्यास
+३.३ वाक्यान्तरण: लिङ्ग, वचन, पुरुष, आदर, काल, पक्ष, भाव, वाच्य तथा कथन (प्रत्यक्ष–अप्रत्यक्ष) सँग सम्बद्ध वाक्यान्तरणको अभ्यास
+३.४ विभिन्न वाक्यमा व्यक्त छोटो सङ्कथनलाई एकल वाक्यमा संश्लेषणको अभ्यास
+एकाइ ४: पठनबोध, बुँदाटिपोट र सङ्क्षेपीकरण (पाठघण्टा ७)
+४.१ नेपाली वाङ्मयका विभिन्न क्षेत्रका दृष्टांश तथा अदृष्टांश पाठांशको पठनबोध र बोधात्मक प्रश्नोत्तरको अभ्यास
+४.२ निर्धारित अनुच्छेदबाट बुँदाटिपोटको अभ्यास
+४.३ निर्धारित अनुच्छेदबाट सङ्क्षेपीकरणको अभ्यास
+एकाइ ५: व्यावहारिक लेखन (पाठघण्टा ७)
+५.१ कार्यालयीय तथा व्यापारिक चिठी, निवेदन र सम्पादकलाई चिठी लेखनको अभ्यास
+५.२ विज्ञापन, शुभकामना, निमन्त्रणापत्र, बधाई तथा श्रद्धाञ्जली लेखनको अभ्यास
+५.३ व्यक्तिवृत्त (बायोडाटा) लेखनको अभ्यास
+एकाइ ६: अनुच्छेद र प्रतिवेदन-लेखन (पाठघण्टा ४)
+६.१ विभिन्न शैलीका संसक्तिमूलक अनुच्छेद रचनाको अभ्यास
+६.२ विभिन्न घटना, समारोह, भ्रमण, निरीक्षणमा आधारित प्रतिवेदन लेखनको अभ्यास
+एकाइ ७: सन्दर्भपूर्ण सूचनाको रूपान्तरण (पाठघण्टा ५)
+७.१ अनुच्छेदमा अभिव्यक्त सूचनालाई तालिकामा रूपान्तरण र तालिकालाई अनुच्छेदमा रूपान्तरण
+७.२ अनुच्छेदमा अभिव्यक्त सूचनालाई चित्राकृति (वृत्तचित्र र स्तम्भचित्र)मा रूपान्तरण र चित्राकृति (वृत्तचित्र र स्तम्भचित्र)लाई अनुच्छेदमा रूपान्तरण
+७.३ अनुच्छेदमा अभिव्यक्त सूचनालाई रेखाचित्रमा रूपान्तरण र रेखाचित्रलाई अनुच्छेदमा रूपान्तरण
+७.४ अनुच्छेदमा अभिव्यक्त सूचनालाई आरेखमा रूपान्तरण र आरेखलाई अनुच्छेदमा रूपान्तरण
+५. सन्दर्भग्रन्थ
+अधिकारी, हेमाङ्ग राज (२०६७). प्रयोगात्मक नेपाली व्याकरण. साझा प्रकाशन।
+आचार्य, व्रतराज र गौतम, देवी प्रसाद (२०६१). विशेष नेपाली: प्रयोजनपरक बोध र लेखन. विद्यार्थी पुस्तक भण्डार।
+भट्टराई, रमेशप्रसाद र चौलागाईं, प्रेमप्रसाद (२०७७). प्रज्ञा शैक्षिक व्याकरण. नेपाल प्रज्ञा प्रतिष्ठान।
+शर्मा, मोहनराज (२०७५). नेपाली सन्दर्भपरक व्याकरण. नेपाल प्रज्ञा प्रतिष्ठान।
+सुवेदी, लालानाथ (२०६१). नेपाली बोध र रचनाकौशल. हिमालय बुक स्टल।
+------------------------------------------------------------------
+COURSE: Basic Mathematics I
+------------------------------------------------------------------
+Course No.: BCAM112 | Nature: Theory | Level: BCA | Credit hours: 3 | Total periods: 48 | Semester: I
+1. Course Introduction
+Foundational course giving BCA students essential mathematical concepts and skills applicable to computing and problem solving. It integrates logical reasoning, algebraic structures, combinatorics, graph theory and optimization to build an analytical framework for programming, algorithm design, data analysis and system modeling. Starts with propositional and predicate logic (algorithmic thinking, formal proofs). Sets, relations and functions introduce structures used in databases, programming and discrete modeling. Boolean algebra and logic gates bridge mathematics and digital circuit design. Linear algebra covers matrix operations, systems of equations, eigenvalues/eigenvectors (graphics, simulations, data transformations). Combinatorics and recurrence relations support algorithm efficiency and dynamic programming. Graph theory covers networks, connectivity, DFS and BFS (AI, social networks, cybersecurity). Optimization covers linear programming and gradient descent (decision-making, operations research, machine learning).
+2. Course Objectives
+- Apply propositional and predicate logic to analyze logical statements and construct valid arguments in computing contexts.
+- Perform operations on sets, relations and functions; distinguish injective, surjective and bijective mappings.
+- Construct and evaluate truth tables and logic gate diagrams using Boolean algebra.
+- Execute matrix operations (addition, multiplication, transpose) and compute determinants, inverses and rank.
+- Solve systems of linear equations by Gaussian elimination and matrix inversion; interpret eigenvalues and eigenvectors (2x2 cases).
+- Apply permutations, combinations and recurrence relations in combinatorics and algorithm design.
+- Analyze graph structure (types, degrees, paths, cycles) and represent graphs using adjacency matrices.
+- Implement graph traversal algorithms DFS and BFS.
+- Understand vectors and their types; compute dot product, cross product and vector triple product.
+- Evaluate vector spaces and subspaces; determine basis, dimension and orthogonality.
+- Formulate and solve linear programming problems using graphical and simplex methods.
+- Interpret gradient descent conceptually and explain its role in optimization and machine learning.
+3. Course Contents
+Unit I: Logic and Discrete Structures (10 hrs)
+ Objectives: apply propositional and predicate logic; perform set operations; describe relations and functions with computing examples; use Boolean algebra and logic gates in digital logic design.
+ 1.1 Propositional & Predicate Logic
+ 1.2 Sets
+ 1.3 Ordered pairs and Relations
+ 1.4 Functions (Injective/Surjective/Bijective)
+ 1.5 Basics of Boolean Algebra (Logic Gates, Truth Tables)
+Unit II: Linear Algebra for Computer (10 hrs)
+ Objectives: matrix operations; determinants, inverses, rank; solve linear systems; basics of eigenvalues/eigenvectors and their importance in computer science.
+ 2.1 Matrices introduction
+ 2.2 Operations of matrix (Addition, Multiplication, Transpose)
+ 2.3 Determinants
+ 2.4 Inverses
+ 2.5 Rank
+ 2.6 Solving Linear Systems (Gaussian Elimination, Matrix Inversion)
+ 2.7 Eigenvalues & Eigenvectors (2x2 cases, intuitive applications)
+Unit III: Combinatorics and Recursion (6 hrs)
+ Objectives: counting principles using permutations and combinations; basic combinatorial problems; formulate and solve simple recurrence relations and use them in programming and algorithms.
+ 3.1 Introduction
+ 3.2 Permutations
+ 3.3 Combinations
+ 3.4 Recurrence relations and applications
+Unit IV: Graph Theory for Computer Applications (8 hrs)
+ Objectives: classify graphs; represent using adjacency matrices and lists; analyze paths, degrees, cycles; implement and trace DFS/BFS; apply graph theory in real-world computer applications.
+ 4.1 Introduction
+ 4.2 Types of graphs
+ 4.3 Degree, Paths, Cycles
+ 4.4 Adjacency matrix
+ 4.5 Graph Traversal (DFS/BFS)
+Unit V: Vector and Vector Space (8 hrs)
+ Objectives: define vectors (geometric/algebraic representation); types of vectors (zero, unit, position, co-initial); 2D/3D notation; dot product (projection, angle); cross product in 3D (perpendicular vector, area of parallelogram); scalar triple product and vector triple product; define vector space and subspace and verify a given set; basis and dimension; linear independence and span.
+ 5.1 Introduction
+ 5.2 Types of vectors
+ 5.3 Dot product and cross product
+ 5.4 Vector triple product
+ 5.5 Vector Spaces & Subspaces
+ 5.6 Basis, Dimension, Orthogonality
+Unit VI: Optimization (6 hrs)
+ Objectives: basics of linear programming; graphical and simplex methods; concept of gradient descent; applications of optimization in machine learning.
+ 6.1 Linear Programming Introduction
+ 6.2 Graphical Method
+ 6.3 Simplex method
+ 6.4 Gradient Descent (Conceptual, no proofs)
+ 6.5 Applications in Machine Learning
+4. Methodology and Techniques
+- Interactive lectures (whiteboard, slides, real-life analogies for computing/technology).
+- Regular classwork and group activities on linear algebra, logic, graph theory.
+- Graphing tools; matrix operations via calculators/software (Excel, MATLAB, Python); visual aids for vector geometry and graph traversal.
+- Pair/group work (logic circuits, recursion, graph theory).
+- Numerical and matrix problems implemented in spreadsheets or programming.
+- Discussion of alternative problem-solving strategies; encourage questions.
+- Periodic assignments and small projects (truth tables, real-world optimization).
+- Frequent short reviews, quizzes, feedback.
+- Online visualizations/videos/simulations where possible.
+5. Evaluation Scheme
+5.1 Internal Evaluation (40%)
+ a) Problem solving and class presentation: 5*5 = 25 marks (5 project-type questions after certain units, followed by presentation and viva)
+ b) Lab work: 5 marks (Python, Excel or Logisim: logic gates, matrix operations, graph traversal, set operations, basic optimization)
+ c) Mid-term exam: 10 marks
+5.2 End Semester Examination (60%): Group A short answer, Group B long answer/case studies. Total 60 marks. (Question counts not filled in the source.)
+Recommended Textbooks/Resource Books
+Deo, N. (2017). Discrete Mathematics and Graph Theory. Prentice-Hall India.
+Lipschutz, S., & Lipson, M. (2018). Schaum's Outline of Linear Algebra (5th ed.). McGraw-Hill Education.
+Lay, D. C., Lay, S. R., & McDonald, J. J. (2016). Linear Algebra and Its Applications (5th ed.). Pearson.
+Rosen, K. H. (2019). Discrete Mathematics and Its Applications (8th ed.). McGraw-Hill Education.
+Cormen, T. H., Leiserson, C. E., Rivest, R. L., & Stein, C. (2022). Introduction to Algorithms (4th ed.). MIT Press.
+Taha, H. A. (2017). Operations Research: An Introduction (10th ed.). Pearson.
+Kolman, B., Busby, R. C., & Ross, S. (2018). Discrete Mathematical Structures (6th ed.). Pearson.
+Paudel, B. P. (2015). Discrete Mathematics for Computer Science. Kathmandu: Educational Publishing House.
+Shrestha, S. (2016). Linear Algebra and Its Applications. Kathmandu: Buddha Academic Publishers and Distributors.
+K.C., R. (2014). Mathematics for Computer Applications. Kathmandu: Ratna Pustak Bhandar.
+------------------------------------------------------------------
+COURSE: Introduction to Information Technology
+------------------------------------------------------------------
+Course Code: BCAC113 | Theoretical + Practical | Bachelor | Credit hours: 3 | Semester: I | Teaching hours: 64 (32T + 32P)
+1. Course Introduction
+Key areas of modern IT, including essential software, applications and digital skills. Covers basic IT concepts, operating systems, office tools (word processors, spreadsheets, databases, presentations), telecommunications, computer networks, the internet, email, web technologies, AI and ethical considerations in IT.
+2. General Objectives
+- Familiarize students with digital skills including computer fundamentals.
+- Use email, internet and social media to communicate and collaborate.
+- Create and use multimedia and digital resources to make learning more interesting and accessible.
+- Explore AI tools to support learning.
+- Learn about cybersecurity and apply safe practices.
+3. Specific Objectives and Contents
+Unit 1: Fundamentals of Computer (6T+4P)
+ Objectives: describe digital devices and computer systems; evolution of computers; types of computers and uses; input-process-output; hardware parts (CPU, RAM, storage); peripheral devices; system vs application software; role of operating systems; organize files and storage devices.
+ 1.1 Introduction to Digital Devices and Computers
+ 1.2 History and Evolution of Computers
+ 1.3 Types of Computers (Desktop, Laptop, Tablet, Mobile)
+ 1.4 Computer System: Input, Process and Output
+ 1.5 Hardware Components (CPU, RAM, Storage)
+ 1.6 Peripheral Devices and Their Functions
+ 1.7 Software Types: System vs Application
+ 1.8 Operating Systems Overview (Windows, macOS, Linux)
+ 1.9 File Management and Storage Devices
+ Lab work: create and organize folders and files on desktop or mobile; customize desktop settings (wallpaper, theme, taskbar); use system tools like Task Manager and Control Panel.
+Unit 2: Internet and Social Media (5T+5P)
+ Objectives: how the internet works; web browsers and search engines; create/manage email; email etiquette; social media platforms; online collaboration (Google Workspace, Microsoft 365); respectful and safe online behavior; cloud storage and sharing.
+ 2.1 Internet and how it works
+ 2.2 Web Browsers and Search Engines
+ 2.3 Creating and Managing Email Accounts
+ 2.4 Email Etiquette and Communication
+ 2.5 Social Media Platforms
+ 2.6 Online Collaboration Tools (Google Workspace, Microsoft 365)
+ 2.7 Netiquette and Responsible Online Behavior
+ 2.8 Cloud Computing and File Sharing
+ Lab work: create and send an email with subject, message and attachment; search with Google/Bing and bookmark a site; join Google Meet/Teams and share a document; post a short message on social media (or mock platform) following netiquette; upload and share a file via Google Drive/OneDrive with proper access settings.
+Unit 3: Computer Applications and Office Packages (2T+8P)
+ Objectives: identify application packages; word processing (complex documents, consistent styles, tracked changes, sharing); spreadsheets (formatting, data manipulation, formulas/functions, charts); presentations (transitions, animations, presentation techniques).
+ 3.1 Introduction to Office Packages: Microsoft Office, Google Workspace, LibreOffice; installation, setup or subscription
+ 3.2 Word Processor: create/edit/format documents, styles, headers and footers, page numbers, section breaks, collaboration (track changes, comments, share)
+ 3.3 Spreadsheet: create/format spreadsheets, enter/edit data, basic formulas and functions, data visualization (charts and graphs)
+ Lab work: word processor report as per teacher instruction; spreadsheet data analysis and report as per teacher instruction.
+Unit 4: Multimedia and Interaction (4T+8P)
+ Objectives: basic multimedia elements (text, images, audio, video); presentations with interactive features; basic image editing; audio recording/editing; short video creation/editing; digital storytelling; captions and alt text; combine multimedia into social activities.
+ 4.1 Introduction to Multimedia Elements
+ 4.2 Creating Presentations and Interactive features
+ 4.3 Basic Image Editing and Practices
+ 4.4 Audio Recording and Editing Tools
+ 4.5 Video Creation and Editing Basics
+ 4.6 Using Digital Storytelling Tools
+ 4.7 Accessibility in Multimedia (Captions, Alt Text)
+ 4.8 Integrating Multimedia Social activities
+ Lab work: presentation in PowerPoint/Google Slides with text, images, transitions; edit an image in Canva/online tools (text, colors); record and edit audio (Audacity); short video from images, audio and text (CapCut); add captions and alt text.
+Unit 5: Artificial Intelligence Tools (5T+5P)
+ Objectives: define AI and how it works; everyday uses; chatbots and virtual assistants; AI for writing and research; prompts and analysis of generative AI output; create images/music with AI; ethical issues and bias.
+ 5.1 Artificial Intelligence
+ 5.2 Everyday Uses of AI
+ 5.3 Introduction to Chatbots and Virtual Assistants
+ 5.4 Using AI for Writing and Research
+ 5.5 Prompt Engineering and Generative AI
+ 5.6 AI Tools for Creativity (Image Generation, Music Creation)
+ 5.7 Ethical Use of AI and Bias Awareness
+ Lab work: interact with an AI chatbot and summarize answers; compose a paragraph and revise with an AI writing assistant; design prompts and compare responses; generate images or music with AI; compare AI outputs for bias or ethical concerns.
+Unit 6: Cyber Security and Social Behaviour (8T+4P)
+ Objectives: describe cybercrime and security; common online threats; safe browsing and data protection; strong passwords and secure login; social media privacy settings; digital reputation; report and respond to incidents; cyber laws and responsible behavior; digital citizenship.
+ 6.1 Concept of Cybercrime and Information Security
+ 6.2 Common Threats: Viruses, Phishing, Malware
+ 6.3 Safe Browsing Practices
+ 6.4 Password Management and Authentication
+ 6.5 Privacy Settings on Social Media
+ 6.6 Digital Footprint and Online Reputation
+ 6.7 Reporting and Responding to Cyber Incidents
+ 6.8 Cyber Laws and Responsible Use
+ 6.9 Digital Citizenship
+ Lab work: scan a device for viruses with antivirus and review results; create a strong password and test it; adjust social media privacy settings; identify phishing emails from a sample set; review your digital footprint by searching your name online.
+4. Instructional Techniques
+Lecture with multimedia projector, demonstration, practical classes, discussion, brainstorming. Techniques: interactive lectures with multimedia; hands-on practice and lab activities; visual aids and simulations; collaborative learning; project-based and creative challenges; formative assessment and scaffolding.
+5. Evaluation
+Standard scheme (see top). Internal 40: Attendance, Internal Exam, Readiness for learning, Lab/Project/Presentation (10 each). Semester exam 40 (conducted by Examination Controller's Office): short and long answer questions.
+6. Recommended Books
+Sinha, P. K., & Sinha, P. (2021). Computer Fundamentals: Concepts, Systems & Applications, 8th Edition. BPB Publications.
+Leon, A., & Leon, M. (2009). Fundamentals of Information Technology, 2/e. New Delhi: Vikas Publishing House.
+Bowen, J. A., & Watson, C. E. (2024). Teaching with AI: A practical guide to a new era of human learning. Johns Hopkins University Press.
+Khan, S. (2024). Brave New Words: How AI will revolutionize education (and why that's a good thing). Viking.
+Cox, J., Lambert, J., & Frye, C. (2011). Microsoft Office Professional 2010 Step by Step. Microsoft.
+Melton, B. (Ed.). (2013). Microsoft Office Professional 2013. O'Reilly Media.
+Lambert, J., & Frye, C. (2013). Microsoft Office Step by Step (Office 2021 and Microsoft 365). Microsoft Press.
+Melton, B., & Dodge, M. (2013). Microsoft Office Home and Student 2013 Step by Step. PHI.
+Rutledge, P.-A. (2014). Office 2013 All-In-One Absolute Beginner's Guide. Pearson India.
+------------------------------------------------------------------
+COURSE: Python Programming
+------------------------------------------------------------------
+Course Code: BCAC114 | Theoretical + Practical | Bachelor | Credit hours: 3 | Semester: I | Teaching hours: 64 (32T + 32P)
+1. Course Description
+Introduction to Python: syntax, control structures, functions, data structures, exception handling, file operations, and libraries NumPy, Pandas, Matplotlib. Students write efficient, readable code and solve real-world problems via lab exercises and projects.
+2. General Objectives
+Explain Python syntax and fundamentals; apply control flow and loops; develop and use functions and modules; work with Python data structures; handle exceptions and file operations; use Python libraries for data analysis and visualization.
+3. Specific Objectives and Contents
+Unit 1: Python Basics and Environment Setup (5T+5P)
+ Objectives: programming concepts and Python's role; install Python and set up environments; write/run scripts; syntax and indentation; variables and data types; basic I/O; comments and style guides; REPL and virtual environments.
+ 1.1 Introduction to Programming and Python
+ 1.2 Installing Python and IDEs (VS Code, Jupyter)
+ 1.3 Writing and Running Python Scripts
+ 1.4 Python Syntax and Indentation
+ 1.5 Variables and Data Types
+ 1.6 Basic Input and Output
+ 1.7 Comments and Code Style
+ 1.8 Using Python REPL and Virtual Environments
+ Practical: install Python and VS Code/Jupyter; script taking user input and printing a formatted message; script demonstrating data types and type conversions; use comments to document a simple program.
+Unit 2: Control Flow and Looping (5T+5P)
+ Objectives: control flow and loops; Boolean logic and comparison operators; conditionals; while loops; for loops; break/continue/pass; nested loops.
+ 2.1 Control Flow and Looping
+ 2.2 Boolean Logic and Comparison Operators
+ 2.3 Conditional Statements (if, elif, else)
+ 2.4 while Loops
+ 2.5 for Loops
+ 2.6 Loop Control Statements (break, continue, pass)
+ 2.7 Nested Loops
+ Practical: demonstrate if; if-elif-else; while loop; nested for loops.
+Unit 3: Functions and Modular Programming (6T+6P)
+ Objectives: define and call functions; parameters and return values; scope and lifetime; default and keyword arguments; basic recursion; lambda; *args and **kwargs; organize code with modules.
+ 3.1 Defining and Calling Functions
+ 3.2 Function Parameters and Return Values
+ 3.3 Variable Scope and Lifetime
+ 3.4 Default and Keyword Arguments
+ 3.5 Recursion Basics
+ 3.6 Lambda Functions
+ 3.7 *args and **kwargs
+ 3.8 Organizing Code with Modules
+ Practical: demonstrate functions; program using *args and **kwargs; organize functions into a module and import into another script.
+Unit 4: Data Structures (5T+5P)
+ Objectives: lists and built-in methods; tuples (immutability); sets and set operations; dictionaries; list and dictionary comprehensions; nested data structures.
+ 4.1 Lists and List Operations
+ 4.2 Tuples and Tuple Operations
+ 4.3 Sets and Set Operations
+ 4.4 Dictionaries and Dictionary Operations
+ 4.5 List and Dictionary Comprehensions
+ 4.6 Nested Data Structures
+ 4.7 Iterating and Manipulating Structures
+ Practical: create a list and perform basic operations (add, remove, sort); program demonstrating a dictionary; nested dictionary to store and retrieve records.
+Unit 5: Exception Handling and File Operations (5T+5P)
+ Objectives: purpose of exception handling and file operations; common errors and exceptions; try/except/finally; custom exceptions; read/write text files; with statement; CSV files; JSON files.
+ 5.1 Exception Handling and File Operations
+ 5.2 Introduction to Errors and Exceptions
+ 5.3 try, except, finally Blocks
+ 5.4 Raising and Custom Exceptions
+ 5.5 Working with Text Files (open, read, write)
+ 5.6 Using with Statement for File Handling
+ 5.7 Reading and Writing CSV Files
+ 5.8 Working with JSON Files
+ Practical: demonstrate try-except; script reading from and writing to a text file; parse a CSV and display formatted; read a JSON file and extract specific data.
+Unit 6: Python Libraries (6T+6P)
+ Objectives: NumPy arrays and structure; array operations and indexing; Pandas Series and DataFrames; data cleaning and manipulation; grouping and aggregation; Matplotlib basics; line, bar, scatter plots; combine Pandas and Matplotlib.
+ 6.1 Introduction to NumPy Arrays
+ 6.2 Array Operations and Indexing
+ 6.3 Introduction to Pandas Series and DataFrames
+ 6.4 Data Cleaning and Manipulation
+ 6.5 Grouping and Aggregation in Pandas
+ 6.6 Introduction to Matplotlib
+ 6.7 Plotting with Matplotlib (Line, Bar, Scatter)
+ 6.8 Combining Pandas and Matplotlib for Analysis
+ Practical: create and manipulate NumPy arrays (reshape, slice, arithmetic); load a CSV into a Pandas DataFrame and perform basic analysis; generate a bar chart and line plot with Matplotlib.
+4. Instructional Techniques
+Lecture, demonstration, practical classes, discussion, brainstorming. Techniques: active learning and problem-based instruction; hands-on lab work; visual and simulation-based demonstrations; concept mapping and incremental scaffolding; peer instruction and think-pair-share; mini-projects and design challenges; flipped classroom; continuous formative assessment.
+5. Evaluation
+Standard scheme (Internal 40: Attendance, Internal Exam, Readiness for learning, Lab/Project/Presentation; semester exam 40 by Examination Division, Dean office; practical 20).
+6. Recommended Books
+Brown, M. C. (2018). Python: The Complete Reference, 4th Ed. McGraw-Hill. ISBN 9789387572942
+Barry, P. (2017). Head First Python, 2nd Ed. O'Reilly Media.
+Matthes, E. (2019). Python Crash Course: A hands-on, project-based introduction to programming, 2nd Ed.
+Shaw, Z. A. (2017). Learn Python 3 the Hard Way. Addison-Wesley.
+Beazley, D. M., & Jones, B. K. (2013). Python Cookbook: Recipes for Mastering Python 3, 3rd Ed. O'Reilly.
+------------------------------------------------------------------
+COURSE: Computer Hardware and Troubleshooting
+------------------------------------------------------------------
+Course Code: BCAC115 | Theoretical + Practical | Bachelor | Credit hours: 3 | Semester: I | Teaching hours: 64 (32T + 32P)
+1. Course Description
+Theory and skills about computer hardware, mobile repair and system troubleshooting. Students assemble PCs, diagnose faults, repair mobile devices and resolve OS issues using real tools and simulators. Emphasis on practical skills, safety and problem-solving.
+2. General Objectives
+Assemble and configure desktops from compatible components; diagnose and repair hardware faults in PCs and mobiles; use BIOS/UEFI and diagnostic tools; perform OS installation, recovery and driver management; apply preventive maintenance; build repair procedures and communicate technical solutions clearly.
+3. Specific Objectives and Contents
+Unit 1: Fundamentals of Computer Hardware (6T+4P)
+ Objectives: identify computer types and components; label motherboard architecture; install and test a CPU safely; install and troubleshoot RAM; connect storage devices and measure PSU voltages.
+ 1.1 Types of computers and hardware
+ 1.2 Motherboard architecture
+ 1.3 CPU types and installation
+ 1.4 RAM types and troubleshooting
+ 1.5 Storage devices (HDD, SSD, NVMe)
+ 1.6 Power supply units and voltages
+ 1.7 Cooling systems and thermal management
+ 1.8 Safety and ESD precautions
+ Lab: identify and install components; software diagnostics (Open Hardware Monitor, Speccy); digital multimeter usage and voltage range interpretation.
+Unit 2: Microprocessor and System Architecture (6T+4P)
+ Objectives: basic function of a microprocessor; instruction sets and registers; clock speed and performance; microprocessor vs microcontroller; chipsets and buses; configure BIOS/UEFI; diagnose CPU/motherboard issues with POST and beep codes.
+ 2.1 Microprocessor basics
+ 2.2 Instruction sets and registers
+ 2.3 Clock speed and performance
+ 2.4 Microprocessor vs microcontroller
+ 2.5 Chipsets and buses
+ 2.6 BIOS/UEFI configuration
+ 2.7 POST and beep codes
+ 2.8 Troubleshooting CPU and motherboard
+ Lab: BIOS update; firmware updates for GPU and SSD; diagnose POST errors; replace and test CPUs.
+Unit 3: PC Assembly and Maintenance (2T+8P)
+ Objectives: plan a PC build by needs and budget; check compatibility; case layout and cable management; install OS and drivers; configure peripherals; benchmarking and stress testing; preventive maintenance and troubleshooting of assembled PCs.
+ 3.1 PC build planning
+ 3.2 Component compatibility
+ 3.3 Case and cable management
+ 3.4 Installing OS and drivers
+ 3.5 Peripheral setup
+ 3.6 Benchmarking and stress testing
+ 3.7 Preventive maintenance
+ 3.8 Troubleshooting assembled PCs
+ Lab: assemble a PC from scratch; install Windows/Linux; perform stress tests; VirtualBox/VMware OS installation and system testing; automate driver installation (Snappy Driver Installer, Driver Booster or similar).
+Unit 4: Mobile Device Hardware and Repair (6T+6P)
+ Objectives: mobile architecture; battery and charging circuit issues; repair/replace displays and touchscreens; network and SIM problems; software flashing and recovery; common Android/iOS faults; mobile diagnostic tools.
+ 4.1 Mobile architecture overview
+ 4.2 Battery and charging circuits
+ 4.3 Display and touchscreen repair
+ 4.4 Network and SIM issues
+ 4.5 Software flashing and recovery
+ 4.6 Common Android/iOS faults
+ 4.7 Mobile diagnostic tools
+ 4.8 Safety and handling
+ 4.9 Battery calibration
+ Lab: disassemble and reassemble phones; replace screens and batteries; flash firmware and recover bricked devices.
+Unit 5: Operating System Troubleshooting (6T+4P)
+ Objectives: OS boot process; resolve BSOD and boot loops; safe mode and recovery tools; repair registry and system files; remove viruses and malware; detect/fix driver conflicts; backup, restore, reinstall or clone.
+ 5.1 OS boot process
+ 5.2 Common OS errors (BSOD, boot loops)
+ 5.3 Safe mode and recovery tools
+ 5.4 Registry and system file repair
+ 5.5 Virus and malware removal
+ 5.6 Driver conflicts
+ 5.7 Backup and restore
+ 5.8 OS reinstallation and cloning
+ Lab: use recovery tools; remove virus/malware from infected devices; repair corrupted OS; clone and restore systems; Windows Event Viewer and Linux journaling for error analysis.
+Unit 6: Diagnostic Tools and Repair (6T+6P)
+ Objectives: multimeter for PSU/voltage; POST diagnostic cards; software diagnostics; data recovery; printer/scanner troubleshooting; laptop-specific problems; component-level repair and service documentation.
+ 6.1 Multimeter and power testing
+ 6.2 POST diagnostic cards
+ 6.3 Software tools (HWMonitor, MemTest86)
+ 6.4 Data recovery tools
+ 6.5 Printer and scanner troubleshooting
+ 6.6 Laptop-specific issues
+ 6.7 Component-level repair
+ 6.8 Remote desktop tools: AnyDesk, TeamViewer
+ 6.9 Customer service and documentation
+ Lab: use diagnostic cards; recover data from damaged drives; troubleshoot laptops and peripherals; remote support via AnyDesk/TeamViewer; service documentation using digital ticketing (Freshdesk, Zoho Desk).
+4. Instructional Techniques
+Lecture, demonstration, practical classes, discussion, brainstorming. Essential tools: multimeter, screwdriver set, POST diagnostic card, thermal paste and applicator, antistatic wrist strap, mobile opening toolkit, soldering iron, USB bootable recovery drives, software like HWMonitor, CrystalDiskInfo, MemTest86, Rufus. Techniques: hands-on lab-first approach; visual and interactive tools; problem-based learning; checklist and task-based assessment; role play and customer interaction.
+5. Evaluation
+Standard scheme.
+6. Recommended Books
+Gookin, D. (2023). Troubleshooting & Maintaining PCs All-in-One (4th ed.). John Wiley & Sons.
+Roberts, R. M. (2021). Computer Service and Repair (5th ed.). Goodheart-Willcox.
+Felix, B. (2024). The Complete Manual for Mobile Phone Repair: Expert Guidance for Every Step. Independently Published.
+Mueller, S. (2015). Upgrading and Repairing PCs (22nd ed.). Que.
+James, K. L. (2013). Computer Hardware: Installation, Interfacing, Troubleshooting and Maintenance. PHI Learning.
+==================================================================
+SEMESTER II
+==================================================================
+------------------------------------------------------------------
+COURSE: Object Oriented Programming with Java
+------------------------------------------------------------------
+Course Code: IT BCAC123 | Theoretical + Practical | Bachelor | Credit hours: 3 | Semester: II | Teaching hours: 64 (32T + 32P)
+1. Course Description
+Fundamental concepts of OOP using Java: Java syntax and structure, then classes, objects, encapsulation, inheritance, polymorphism, abstraction, exception handling and file I/O. Through practical demonstrations and lab work, students develop modular, reusable, maintainable Java applications.
+2. General Objectives
+- Recognize Java fundamentals: syntax, data types, control structures.
+- Apply OOP principles (encapsulation, inheritance, polymorphism, abstraction).
+- Examine abstract classes and interfaces and their use cases.
+- Implement exception handling and file I/O in robust programs.
+- Design modular Java applications using OOP to improve reusability and maintainability.
+3. Specific Objectives and Contents
+Unit 1: Introduction to Java (5T+5P)
+ Objectives: history, key features, applications of Java; set up the development environment (JDK, IDEs); basic syntax (variables, data types, arithmetic/relational/logical/bitwise operators); control statements (if-else, switch-case, for, while, do-while); Scanner and System.out for I/O.
+ 1.1 Overview of Java: History, Features, and Applications
+ 1.2 Setting up the Java Development Environment (JDK, IDEs)
+ 1.3 Basic Syntax: Variables, Data Types, Operators (Arithmetic, relational, logical, bitwise)
+ 1.4 Control Statements: if-else, switch-case, loops (for, while, do-while)
+ 1.5 Input and Output: Using Scanner and System.out
+ Practical: program taking user input and displaying a message; program demonstrating data types and type conversions; demonstrate the control statement if; if-elif-else statements; while loop; nested for loops.
+Unit 2: Classes, Objects, and Encapsulation (5T+5P)
+ Objectives: core OOP concepts (class, object, encapsulation, inheritance, polymorphism, abstraction); class definition and object creation; constructors (default and parameterized) and 'this'; access modifiers; data hiding with private fields and public getters/setters.
+ 2.1 Introduction to OOP Concepts
+ 2.2 Defining Classes and Creating Objects
+ 2.3 Constructors: default and parameterized
+ 2.4 Access Modifiers: public, private, protected
+ 2.5 Encapsulation: Private Fields, Public Methods, Getters and Setters
+ 2.6 The 'this' keyword
+ Practical: define a class and create multiple objects; default and parameterized constructors; private fields with public getter/setter; 'this' keyword in constructors and methods; effect of public/private/protected in a class hierarchy.
+Unit 3: Inheritance and Polymorphism (6T+6P)
+ Objectives: inheritance with 'extends' (single, multilevel, hierarchical); 'super' for constructor chaining and method invocation; method overriding vs overloading; compile-time and runtime polymorphism; abstract classes and methods.
+ 3.1 Inheritance: Extending Classes Using 'extends' Keyword
+ 3.2 Types of Inheritance: Single, Multilevel, Hierarchical
+ 3.3 'Super' Keyword and Constructor Chaining
+ 3.4 Method Overriding vs. Method Overloading
+ 3.5 Polymorphism: Compile-Time and Runtime Polymorphism
+ 3.6 Abstract classes and methods
+ Practical: single inheritance with extends; multilevel inheritance (at least three levels); hierarchical inheritance (one base, two derived); method overriding and runtime polymorphism via base class reference; abstract class with abstract methods implemented in subclasses.
+Unit 4: Interfaces and Abstract Classes (5T+5P)
+ Objectives: compare abstract classes and interfaces; abstract classes for partial implementation; define/implement interfaces; default and static methods in interfaces; choose abstract class vs interface.
+ 4.1 Abstract Classes: Partial Implementation Using 'abstract' Keyword
+ 4.2 Interfaces: Defining Contracts Using 'interface' Keyword
+ 4.3 Differences Between Abstract Classes and Interfaces
+ 4.4 Default and Static Methods in Interfaces
+ Practical: abstract class with at least one abstract method; define and implement an interface; main differences between abstract class and interface in one program; default and static methods in an interface called from an implementing class.
+Unit 5: Exception Handling and File Operations (5T+5P)
+ Objectives: checked vs unchecked exceptions; try-catch-finally; custom exceptions extending Exception; file streams for reading/writing; byte vs character streams.
+ 5.1 Understanding Exceptions: Checked vs. Unchecked Exceptions
+ 5.2 Try-Catch-Finally Blocks
+ 5.3 Custom Exceptions
+ 5.4 File Input/Output: Reading and Writing Files
+ 5.5 Working with Streams: Byte Streams and Character Streams
+ Practical: checked and unchecked exceptions using try-catch; try-catch-finally and a custom exception extending Exception; read from and write to a file using both character and byte streams with proper exception handling.
+5. Instructional Techniques
+Lecture, demonstration, practical classes, discussion, brainstorming. Techniques: active learning and problem-based instruction; hands-on lab work; visual and simulation-based demonstrations; concept mapping and incremental scaffolding; peer instruction and think-pair-share; mini-projects and design challenges; flipped classroom; continuous formative assessment.
+6. Evaluation
+Internal 40 + Practical 20 + Semester exam 40 (= 100). Pass separately in each.
+6.1 Internal (40): Attendance 5, Internal Exam 15, Assignments 10, Lab Work/Project/Presentation 10.
+6.2 Semester exam (40): Examination Division, Dean office; short and long answer questions.
+6.3 Practical (20): Internal 5; External: Lab Report 5, Lab Exam 5, Viva 5.
+7. Recommended Books
+Text: Somashekara, M. T., Guru, D. S., & Manjunatha, K. S. (2017). Object Oriented Programming with JAVA (Eastern economy edition). PHI Learning. ISBN 9788120352872
+Reference: Schildt, H. (2022). Java: A Beginner's Guide, 9th Ed. McGraw Hill.
+Sierra, K., & Bates, B. (2022). Head First Java, 3rd Ed. O'Reilly Media.
+Horstmann, C. S., & Cornell, G. Core Java Volume I - Fundamentals, 9th Ed.
+Horstmann, C. S., & Cornell, G. Core Java Volume II - Advanced Features, 9th Ed.
+Schildt, H. Java: The Complete Reference, 9th Ed.
+Deitel, P. J., & Deitel, H. M. (2013). Java: How to Program. PHI Learning.
+Web links: codecademy.com, freecodecamp.org, hackerrank.com, leetcode.com, codegym.cc
+------------------------------------------------------------------
+COURSE: Discrete Structure
+------------------------------------------------------------------
+Course Code: BCAC 124 | Theoretical + Practical | Bachelor | Credit hours: 3 | Semester: II | Teaching hours: 48 (32T + 16P)
+1. Course Description
+Fundamental concepts of Discrete Mathematics forming the mathematical foundation of computer science, information and communication technology and logical thinking. Emphasis on problem solving, logical reasoning and practical applications relevant to ICT and teaching practice.
+2. General Objectives
+- Understand basic concepts of discrete structures used in ICT and computer science.
+- Apply logical reasoning and mathematical thinking to real-life and ICT problems.
+- Use set theory, relations and functions in data organization and analysis.
+- Analyze algorithms using counting techniques and basic graph theory.
+- Develop problem-solving skills for teaching mathematics and ICT.
+- Integrate discrete mathematics concepts into classroom teaching using practical activities and digital tools.
+3. Specific Objectives and Contents
+Unit 1: Mathematical Logic (8 hrs)
+ Objectives: define propositions (simple/compound); logical connectives; truth tables; tautologies, contradictions, contingencies; logical equivalence; propositional logic through programming.
+ 1.1 Propositions and logical connectives
+ 1.2 Truth tables
+ 1.3 Tautologies and contradictions
+ 1.4 Logical equivalence
+ 1.5 Applications of logic in ICT
+ Practical: Python program to implement logical operators (AND, OR, NOT); perform and display results of AND, OR, NOT.
+Unit 2: Set Theory (10 hrs)
+ Objectives: define sets and types; union, intersection, difference; Venn diagrams; Cartesian product; set theory in databases and programming.
+ 2.1 Sets and types of sets
+ 2.2 Set operations
+ 2.3 Venn diagrams
+ 2.4 Cartesian product
+ 2.5 Applications of sets in databases and programming
+ Practical: Python program for union, intersection and difference of two sets; represent sets using Python lists, input elements from the user and display results of all set operations clearly.
+Unit 3: Relations and Functions (10 hrs)
+ Objectives: define relations and functions and types; represent relations (tables, matrices, diagrams); properties (reflexive, symmetric, transitive); one-to-one and onto; applications in computing.
+ 3.1 Relations and their properties
+ 3.2 Types of relations
+ 3.3 Functions and types of functions
+ 3.4 Composition of functions
+ 3.5 Applications in computer systems
+ Practical: Python program to represent a relation using a matrix (input a set of elements and the relation as a binary matrix); display the relation matrix and check whether it is reflexive, symmetric or transitive.
+Unit 4: Counting Techniques (10 hrs)
+ Objectives: basic counting principles; factorial, permutation, combination formulas; Pigeonhole Principle; counting problems in algorithms and ICT; choose the right counting strategy.
+ 4.1 Permutations and combinations
+ 4.2 Pigeonhole principle
+ 4.3 Basic principles of counting
+ 4.4 Applications in algorithm design and data analysis
+ Practical: Python program to calculate factorial, permutations (nPr) and combinations (nCr).
+Unit 5: Graph Theory (10 hrs)
+ Objectives: define graphs, types and components; adjacency matrices and lists; paths, circuits, connectivity; graph concepts in networks and ICT; basic graph operations and algorithms in programming.
+ 5.1 Introduction to graphs
+ 5.2 Types of graphs
+ 5.3 Paths and circuits
+ 5.4 Trees and their applications
+ 5.5 Use of graphs in networks and ICT
+ Practical: Python program to represent a graph using Adjacency Matrix and Adjacency List; recursive Python programs for the Fibonacci sequence or Tower of Hanoi.
+4. Instructional Techniques
+General: lecture, PowerPoint presentation, question-answer, collaborative work, animated figures, Python software.
+Specific: Unit I - discussion, mini lecture, presentation; Unit II - brainstorming, mini lecture, group discussion, problem solving, presentation, demonstration; Unit III - collaborative problem solving and lecture; Unit IV - questions-answers and verification in computer; Unit V - discussion, questions-answers and group discussion.
+5. Evaluation
+5.1 Internal (40): Attendance 5, Group works and presentation 10, Assignments 10, Unit test and midterm 15.
+5.2 External (Final Exam) 40: Examination Division, Dean's Office; short and long answer questions.
+5.3 External Practical Exam/Viva (20 points).
+6. Books
+Recommended: Erciyes, K. (2021). Discrete Mathematics and Graph Theory: A Concise Study Companion and Guide. Springer Nature.
+Levin, O. (2017). Discrete Mathematics: An Open Introduction. University of Northern Colorado.
+Rosen, K. H. (2008). Discrete Mathematics and Its Applications, 7th Ed. McGraw Hill.
+Kurgalin, S., & Borzunov, S. (2020). The Discrete Math Workbook: A Companion Manual Using Python. Springer Cham. ISBN 978-3-030-42220-2
+Reference: Junghenn, H. D. (2023). Discrete Mathematics with Coding. ISBN 9781032398525
+Kolman, B., Busby, R. C., & Ross, S. (2009). Discrete Mathematics and Its Structures (6th Ed.). Delhi: PHI Learning.
+------------------------------------------------------------------
+COURSE: English I (English Grammar and Composition)
+------------------------------------------------------------------
+Course Code: BCAE121 | Semester: II | Credit: 3 | Teaching hours: 48 | Nature: Compulsory (Theory)
+Course Description
+Improves proficiency in English at the upper-intermediate level; communicative competence through integrated speaking, listening, reading and writing; grammatical accuracy, vocabulary development and pronunciation through contextual learning. Students engage in discussions, presentations, listening exercises, reading comprehension and writing tasks on real-life topics; introduces academic and professional communication.
+Course Objectives
+1. Develop fluency and accuracy in spoken English in academic and social contexts.
+2. Enhance reading skills for academic and general texts.
+3. Develop writing skills for paragraphs, emails and short essays.
+4. Expand vocabulary and idiomatic expressions.
+5. Use grammatical structures correctly in speech and writing.
+6. Build confidence in presentations, discussions and interactive communication.
+Course Contents
+Unit 1: Basic Grammar (8 hrs)
+ Review of tenses (Present, Past, Future); Question formation; Conditionals, Gerunds and Infinitives; Modals; Passive; Reporting Speech; Clauses; Nouns; Quantifiers
+Unit 2: Vocabulary for Everyday Communication (8 hrs)
+ Building vocabulary: learning through context; Collocations and phrasal verbs; Idiomatic expressions; Everyday communication strategies
+Unit 3: Reading and Critical Thinking (10 hrs)
+ Reading strategies for comprehension; Main ideas and supporting details; Interpreting opinions and making arguments; Reading academic texts
+Unit 4: Listening and Pronunciation (6 hrs)
+ Listening for gist and specific information; Understanding different accents; Stress, rhythm and intonation; Pronunciation practice
+Unit 5: Writing Skills (8 hrs)
+ Paragraph writing; Formal and informal emails, letters, articles and reports; Opinion writing; Descriptive and narrative writing
+Unit 6: Speaking and Presentation Skills (8 hrs)
+ Facing interview questions; Engaging in conversation; Group discussion; Expressing opinions and arguments; Public speaking and presentations; Academic and professional communication
+Mode of Instruction
+Communicative, student-centered: interactive lectures; pair and group work; listening and speaking activities; classroom discussions; audio-visual materials; presentation and project work; continuous assessment and feedback.
+Evaluation Scheme
+Internal Assessment 40%: Attendance 5%, Assignments 10%, Presentation 10%, Mid-term test 15%. Final Examination 60%.
+Prescribed Book: English File Upper-Intermediate Student's Book (Fourth Edition) A and B
+Recommended Books: Practical English Usage; Oxford Practice Grammar; English Vocabulary in Use Upper-Intermediate
+------------------------------------------------------------------
+COURSE: Basic Mathematics II
+------------------------------------------------------------------
+Course No.: BCAM122 | Level: BCA | Semester: II | Credit hours: 3 | Nature: Theory | Total periods: 48
+1. Course Introduction
+Builds on calculus and mathematical reasoning from Mathematics I: limits, continuity, differentiation and integration with real-world applications; derivative-based optimization; area and volume via integrals; numerical methods for practical problems; sequences and series; Taylor/Maclaurin expansions (backbone of algorithm analysis, machine learning and numerical computing).
+2. Course Objectives
+- Comprehend limits and continuity and their importance in analyzing functions.
+- Differentiate functions using first principles, chain, product and quotient rules (polynomial, trigonometric, exponential, logarithmic).
+- Analyze functions: critical points, intervals of increase/decrease, concavity; solve optimization and rate-of-change problems.
+- Explain integration as inverse of differentiation; execute substitution, integration by parts, partial fractions.
+- Calculate areas, volumes and lengths using definite and indefinite integrals.
+- Evaluate numerical methods: root-finding, interpolation, curve fitting, numerical integration.
+- Implement Bisection, Newton-Raphson, Lagrange interpolation, least squares fitting, trapezoidal and Simpson's rules.
+- Interpret sequences and series: arithmetic and geometric progressions, convergence tests, binomial expansions, mathematical induction, recursion, Taylor and Maclaurin series.
+- Construct series expansions to approximate functions in computational and applied contexts.
+3. Course Contents and Specific Objectives
+Unit I: Limits and Continuity (4 hrs)
+ Objectives: describe limits and compute algebraically; apply limits to real-world problems; analyze continuity and types of discontinuities.
+ 1.1 Introduction
+ 1.2 Limits and their application
+ 1.3 Continuity and discontinuity
+Unit II: Derivatives and their application (9 hrs)
+ Objectives: define derivative (instantaneous rate of change, slope of tangent); notation; derive by first principle and definition; product rule; quotient rule; chain rule; trigonometric, exponential, logarithmic derivatives; second and third derivatives.
+ 2.1 Introduction
+ 2.2 Derivatives of the Arithmetic function (first principle and definition method)
+ 2.3 Chain Rule, Product Rule, Quotient Rule
+ 2.4 Derivatives of Trigonometric, Exponential, and Logarithmic Functions
+ 2.5 Higher order derivative (up to third order)
+Unit III: Application of Derivatives (6 hrs)
+ Objectives: critical points (first derivative zero or undefined); increasing/decreasing intervals; first derivative test (local maxima, minima, saddle points); concavity via second derivative; second derivative test; interpret concavity in real-world graphs (cost, population growth, acceleration); inflection points; optimization (geometric, economic, physical); rates of change.
+ 3.1 Increasing, decreasing, and critical point
+ 3.2 Concavity
+ 3.3 Inflection point
+ 3.4 Application of derivatives (maximization and minimization, rate of change)
+Unit IV: Integration and its application (10 hrs)
+ Objectives: integration as reverse of differentiation (antiderivatives); definite integral as area under a curve; basic formulas (power, trigonometric, exponential, logarithmic); substitution, integration by parts, partial fractions; definite and indefinite integrals.
+ 4.1 Introduction
+ 4.2 Integration rule (substitution, integration by parts, partial integration)
+ 4.3 Integrals
+ 4.4 Application of integration (length, area and volume)
+Unit V: Numerical Computing (10 hrs)
+ Objectives: importance of numerical methods; numerical errors (round-off, truncation); Bisection Method; Newton-Raphson and convergence; Lagrange interpolation; least squares straight-line fit; accuracy of interpolation and curve fitting; Trapezoidal Rule; Simpson's Rule; compare error bounds; interpret numerical integration results.
+ 5.1 Introduction
+ 5.2 Root-Finding Methods (Bisection, Newton-Raphson)
+ 5.3 Interpolation & Curve Fitting (Lagrange, Least Squares)
+ 5.4 Numerical Integration (Trapezoidal, Simpson's Rule)
+Unit VI: Sequences and Series (9 hrs)
+ Objectives: define sequence and series; general term and sum of AP and GP; apply AP/GP; convergence/divergence of simple infinite series (limit or ratio test); binomial expansion terms and coefficients; prove statements by mathematical induction; Taylor series around a point; derive Maclaurin series for common functions; role of Taylor/Maclaurin series in numerical analysis and machine learning.
+ 6.1 Introduction
+ 6.2 Arithmetic and Geometric Progression
+ 6.3 Convergence of Series
+ 6.4 Binomial Theorem
+ 6.5 Mathematical Induction and Recursion
+ 6.6 Taylor Series
+ 6.7 Taylor and Maclaurin Series
+4. Methodology and Techniques
+Step-by-step demonstrations; visual aids (graphs, charts, animations); real-world examples; guided practice (limits, derivatives, integration, numerical methods); group problem-solving; immediate feedback; software tools (GeoGebra, Desmos, Matlab, Mathematica, WolframAlpha); programming (Python, C, C++) for numerical methods and series approximations; spreadsheets (Excel) for curve fitting and numerical integration; stepwise implementation of root-finding, interpolation and integration; assignments and mini-projects; emphasis on analytical and computational skills; discussion of problem-solving approaches; collaborative learning; lecture notes, textbooks and online resources; independent exploration (Taylor series, optimization).
+5. Evaluation Scheme
+5.1 Internal (40%): a) Problem-solving questions and class presentation 5*3 = 15 marks (5 questions given at end of unit, followed by viva and presentation); b) Lab work 5 marks (Python, Excel or Logisim for limits, derivatives, numerical computing); c) Mid-term test 15 marks; d) Attendance 5 marks.
+5.2 End Semester Exam (60 marks): Group A, Group B (short answer), Group C (long answer/case studies). Question counts not filled in the source.
+Recommended Textbooks/Resource Books
+Stewart, J. (2015). Calculus: Early Transcendentals (8th ed.). Cengage Learning.
+Thomas, G. B., Weir, M. D., & Hass, J. (2018). Thomas' Calculus (14th ed.). Pearson.
+Grewal, B. S. (2013). Higher Engineering Mathematics (43rd ed.). Khanna Publishers.
+Stroud, K. A., & Booth, D. J. (2013). Engineering Mathematics (7th ed.). Palgrave Macmillan.
+Chapra, S. C., & Canale, R. P. (2015). Numerical Methods for Engineers (7th ed.). McGraw-Hill.
+Rosen, K. H. (2012). Discrete Mathematics and Its Applications (7th ed.). McGraw-Hill.
+Apostol, T. M. (2007). Calculus, Volume 1 (2nd ed.). Wiley.
+Bhattarai, M. K., & Bhattarai, P. K. (2021). Calculus and Analytical Geometry (Rev. ed.). Vidyarthi Pustak Bhandar.
+Adhikari, R. (2020). Numerical Methods (3rd ed.). Heritage Publishers & Distributors.
+------------------------------------------------------------------
+COURSE: Computer Architecture and Organization
+------------------------------------------------------------------
+Course Code: BCAC 125 | Theoretical + Practical | Bachelor | Credit hours: 3 | Semester: II | Teaching hours: 64 (32T + 32P)
+1. Course Description
+Fundamental concepts of computer organization and architecture: register transfer language, microoperations, basic computer design, microprogrammed control, CPU components, instruction formats, addressing modes, pipelining, computer arithmetic algorithms, I/O organization, memory hierarchy including cache and virtual memory.
+2. General Objectives
+Explain system components, digital logic and architecture models; convert between number systems and perform binary arithmetic; write and debug basic assembly programs (loops, subroutines, addressing modes); describe CPU datapath, ALU operations and fetch-decode-execute; compare control unit designs and explain basic pipelining and interrupt handling; analyze memory hierarchy performance; evaluate I/O methods (Programmed I/O, Interrupt, DMA), buses and multicore parallelism.
+3. Specific Objectives and Contents
+Unit 1: Concept of Computer Systems and Basic Digital Logic (10 hrs)
+ Objectives: main components (CPU, memory, I/O) and stored-program concept; levels of abstraction and virtual machines; Von Neumann vs Harvard and performance metrics; historical evolution and modern x86/ARM; logic gates (AND, OR, NOT, NAND) and simple Boolean algebra.
+ 1.1 Computer system components (CPU, memory, I/O) and stored-program concept
+ 1.2 Levels of abstraction and virtual machines in multilevel computer organization
+ 1.3 Von Neumann vs. Harvard architecture and basic performance metrics
+ 1.4 Historical evolution and modern families: x86 and ARM
+ 1.5 Digital logic fundamentals: logic gates (AND, OR, NOT, NAND) and simple Boolean algebra
+ 1.6 Combinational vs. sequential circuits (only examples)
+ Practical: in a free logic simulator (Logisim-Evolution, Electronic Workbench) connect basic gates to build and test a simple combinational circuit (e.g., bulb lights only when both inputs are ON); draw a block diagram of a basic computer system (CPU, memory, I/O) using draw.io, PowerPoint or paper; run a simple "Hello World" program and observe step-by-step execution to demonstrate the stored-program concept.
+Unit 2: Computer Architecture and Data Representation (8 hrs)
+ Objectives: number systems (binary, octal, hexadecimal) and conversions; fixed-point and floating-point; binary addition/subtraction using 2's complement; basic multiplication and division incl. Booth's algorithm; error detection/correction codes (parity, Hamming).
+ 2.1 Number systems (binary, octal, hexadecimal) and conversions
+ 2.2 Fixed-point and floating-point representation
+ 2.3 Binary arithmetic: addition, subtraction using 2's complement
+ 2.4 Basic multiplication and division algorithms (Booth's algorithm)
+ 2.5 Error detection and correction codes (parity, Hamming)
+ 2.6 Character and string representation (ASCII, Unicode)
+ Practical: in an assembly simulator (MARS/SPIM) write a short program to add two numbers (e.g., 5 + 7), store and print the result, run step-by-step to observe register changes; in Logisim build a 4-bit adder, apply test inputs (0011 + 0101), use LEDs/displays to confirm the sum (1000); manually convert decimal 25 to binary and IEEE 754 format and verify with Python or an online converter.
+Unit 3: Instruction Set Architecture and Assembly Language Programming (8 hrs)
+ Objectives: instruction formats, types, encoding; addressing modes (immediate, direct, indirect, indexed, register); RISC vs CISC; stack organization, subroutine calls, parameter passing; assembly basics using a simple ISA; procedure linkage, loops, program control.
+ 3.1 Instruction formats, types, and encoding
+ 3.2 Common addressing modes (immediate, direct, indirect, indexed, register)
+ 3.3 RISC vs. CISC design principles and trade-offs
+ 3.4 Stack organization, subroutine calls, and parameter passing
+ 3.5 Assembly language programming basics using simple ISA
+ 3.6 Procedure linkage, loops, and basic program control
+ Practical: in an assembly simulator (emu8086, MARS/SPIM) write a loop to sum a range (1 to 10) and print the total; write a reusable subroutine accepting two arguments, adding them and returning the result via standard registers; code a routine to find the largest number in a small list (5 items) and count instructions to evaluate efficiency.
+Unit 4: Register Transfer, Microoperations, and CPU Organization (10 hrs)
+ Objectives: define RTL; basic micro-operations (arithmetic, logic, shift); simple ALU; datapath; fetch-decode-execute cycle; register organization (general registers and accumulator).
+ 4.1 Register Transfer Language (RTL): simple way to move data
+ 4.2 Basic micro-operations: arithmetic, logic, and shift
+ 4.3 Simple ALU design
+ 4.4 Datapath: how data moves inside the CPU
+ 4.5 Instruction execution cycle: Fetch, Decode, Execute
+ 4.6 Basic register organization (general registers and accumulator)
+ Practical: in Logisim build a basic ALU (4-bit with ADD/AND) and test; in MARS/SPIM single-step a program to observe data moving between registers; sketch a datapath diagram (memory -> register -> ALU) with draw.io/paper.
+Unit 5: Control Unit Design and Microarchitecture (10 hrs)
+ Objectives: hardwired vs microprogrammed control unit; control memory, address sequencing, microinstructions; control unit for simple instructions; instruction-level parallelism and basic pipelining; interrupt and exception processing; modern microarchitecture (Intel Core pipeline, ARM) and trade-offs.
+ 5.1 Concept of Hardwired vs. microprogrammed control unit design
+ 5.2 Control memory, address sequencing, and microinstructions
+ 5.3 Design of control unit for simple instructions
+ 5.4 Instruction-level parallelism and basic pipelining concepts
+ 5.5 Interrupt and exception processing mechanisms
+ 5.6 Modern microarchitecture examples (Intel Core pipeline, ARM) and performance trade-offs
+ Practical: in Logisim build a simple control circuit to fetch and execute one instruction (e.g., ADD) and verify control signals; in MARS/SPIM step through 3-4 instructions and count clock cycles; draw a case-study diagram showing a simple loop executing faster with basic pipelining vs sequential execution.
+Unit 6: Memory Organization and Hierarchy (10 hrs)
+ Objectives: memory hierarchy levels; cache memory and its role; virtual memory (paging, segmentation, TLB); main memory technologies (RAM/ROM chips, interleaving); cache performance analysis (hit/miss rate, miss penalty) and Amdahl's Law; modern memory technologies (DDR, SSD, basic RAID).
+ 6.1 Memory hierarchy: registers, cache, main memory, secondary storage
+ 6.2 Concept of Cache memory
+ 6.3 Virtual memory concepts: paging, segmentation, and TLB
+ 6.4 Main memory technologies (RAM/ROM chips) and interleaving
+ 6.5 Cache performance analysis (hit/miss rate, miss penalty) and Amdahl's Law application
+ 6.6 Modern memory technologies (DDR, SSD, basic RAID)
+ Practical: draw a simple paging example: how a 32-bit address is split into page number and offset (4KB pages).
+Unit 7: Input/Output Organization, Buses, and Parallel Systems (8 hrs)
+ Objectives: I/O interfaces (programmed I/O, interrupt-driven I/O); DMA and I/O processor; system buses (structure, arbitration, timing, PCI/PCIe); peripheral interfacing and modern I/O (x86/ARM SoC); parallel processing basics (multiprocessors, multicore, multithreading).
+ 7.1 I/O interfaces: programmed I/O, interrupt-driven I/O
+ 7.2 Direct Memory Access (DMA) and I/O processor concepts
+ 7.3 System buses: structure, arbitration, timing (PCI/PCIe)
+ 7.4 Peripheral interfacing and modern I/O examples (x86/ARM SoC)
+ 7.5 Parallel processing basics: multiprocessors, multicore, and multithreading
+ Case Study: multiprocessors, multicore and multithreading issues, e.g., a quad-core smartphone runs a game by dividing graphics, sound, input and logic across four cores using multithreading. Issue: why might the game still lag even with four cores working?
+5. Instructional Techniques
+Lecture with multimedia projector, demonstration, practical classes, discussion, brainstorming. Hands-on lab work (Logisim-Evolution, MARS MIPS, Python); visual and simulation-based demonstrations; concept mapping and incremental scaffolding; active learning and problem-based instruction; peer instruction and think-pair-share; mini-projects and design challenges; flipped classroom; continuous formative assessment.
+6. Evaluation
+Internal 40 + Practical 20 + Semester 40 (= 100). Internal: Attendance 5, Internal Exam 15, Assignments 10, Lab Work/Project/Presentation 10. Semester exam: Examination Division, Dean office; short and long answer. Practical: Internal 5; External Lab Report 5, Lab Exam 5, Viva 5.
+7. Recommended Books (Reference)
+Mano, M. M. (2003). Computer System Architecture, 3rd Ed. Prentice Hall of India.
+Stalling, W. (2016). Computer Organization and Architecture: Designing for Performance, 10th Ed. Pearson Education.
+Tanenbaum, A. S. (2013). Structured Computer Organization, 6th Ed. Pearson Education.
+Web links: electronicworkbenchewb.com, logisim.app
+==================================================================
+SEMESTER III
+==================================================================
+------------------------------------------------------------------
+COURSE: English II (Communication Skills)
+------------------------------------------------------------------
+Course Code: BCAE231 | Semester: III | Nature: Compulsory | Teaching hours: 48 | Credit hours: 3
+1. Course Description
+Practical English course developing effective communication in academic, professional and workplace contexts: oral and written communication, interpersonal communication, presentation skills, professional correspondence, technical communication and communication in digital environments. Emphasizes communicating technical information clearly to technical and non-technical audiences.
+2. General Objectives
+1. Develop effective oral and written communication skills.
+2. Communicate confidently in academic and professional situations.
+3. Participate effectively in discussions, meetings and group activities.
+4. Deliver clear and well-organized presentations.
+5. Develop appropriate interpersonal and workplace communication skills.
+6. Write effective professional emails, letters, notices and reports.
+7. Communicate technical information clearly and accurately.
+8. Communicate effectively through digital platforms.
+3. Course Contents
+Unit I: Foundations of Communication (6 hrs) - Defining Communication; Benefits of Communication studies; Career-Focused Communication Skills
+Unit II: Perceiving and Understanding (8 hrs) - Perception Process; Perceiving Others; Perceiving and Presenting Self; Improving Perception
+Unit III: Verbal and Nonverbal Communication (8 hrs) - Defining Verbal Communication; Spoken and Written Communication; Functions of Verbal Communication; Defining Nonverbal Communication; Types of Nonverbal Communication; Functions of Nonverbal Communication
+Unit IV: Technical Communication (6 hrs) - Introduction; Importance of Technical Communication; General and Technical Communication; Objectives and Characteristics of Technical Communication; Levels of Communication
+Unit V: Listening for Communication (6 hrs) - Listening Process; Importance of Listening; Listening Types and Listening Styles; Barriers to Effective Listening; Improving Listening Competence
+Unit VI: Mass Communication (8 hrs) - Defining Mass Communication; Evolution of Mass Communication; Functions of Mass Communication; Grounding Theories of Mass Communication; Media Literacy
+Unit VII: Intercultural Communication (6 hrs) - Defining Intercultural Communication; Intercultural Communication and Relationships; Intercultural Communication Competence; Cultivating Intercultural Communication Competence
+4. Assessment
+Suggested Internal Assessment (40 marks): Listening and Speaking Activities 5; Presentation 5; Group Discussion/Role Play 5; Professional Writing Assignment 5; Technical Communication Assignment 5; Mid-Term Examination 10; Attendance and Participation 5.
+Final Examination (60 marks) should test knowledge and practical communication skills. Suggested structure: Section A short-answer questions 36 marks; Section B long-answer questions 24 marks.
+Prescribed Textbook: Sampson, C., Marshall, D., Batte, E., Hornsby, E., & Johnstone, R. (2022). Fundamentals of Communication. LOUIS: The Louisiana Library Network.
+Reference Books: Barasa, D., & Mudo, B. (Eds.). Communication Skills: A Handbook for Students. Bailey, S. Academic Writing: A Handbook for International Students. Routledge.
+------------------------------------------------------------------
+COURSE: Probability and Statistics
+------------------------------------------------------------------
+Course Code: BCAS 232 | Theoretical + Practical | Bachelor | Credit hours: 3 | Semester: III | Teaching hours: 64 (32T + 32P)
+1. Course Description
+Fundamental introduction to probability and statistics: basic concepts, probability distributions and statistical measures. Students analyze data, apply statistical methods and interpret results accurately through hands-on examples and problem solving.
+2. General Objectives
+Develop a foundation in statistics (collect, organize, analyze data); create and understand univariate and bivariate relationships; apply probability concepts and distributions; perform statistical inference using real or simulated data.
+3. Specific Objectives and Contents
+Unit 1: Introduction (5T+4P)
+ Objectives: define statistics and explain scope/importance; types of data and collection methods; classify data; illustrate data using tabular, diagrammatic and graphical methods.
+ 1.1 Definition
+ 1.2 Scope and Importance of Statistics
+ 1.3 Type of Data
+ 1.4 Method of Data Collection
+ 1.5 Classification of Data
+ 1.6 Presentation of Data
+ Practical: collect primary data and identify data types with Google Forms or Microsoft Forms (multiple-choice, short-answer, checkbox questions); classify and present collected data in tabular and graphical form.
+Unit 2: Analysis of Univariate Data (4T+8P)
+ Objectives: construct frequency distributions; measures of central tendency and dispersion; skewness and kurtosis; interpret univariate data using summary measures.
+ 2.1 Frequency Distribution
+ 2.2 Measures of Central Tendency (Mean, Median, Mode)
+ 2.3 Measures of Dispersion (Range, Mean Deviation, Standard Deviation)
+ 2.4 Measures of Skewness and Kurtosis
+ Practical: generate a frequency distribution using SPSS or R; compute measures of central tendency and dispersion using SPSS or R.
+Unit 3: Analysis of Bivariate Data (5T+5P)
+ Objectives: bivariate data and representation; scatter diagrams; correlation coefficients; regression equations and applications.
+ 3.1 Concept of Bivariate Data
+ 3.2 Scatter Diagram
+ 3.3 Correlation (Karl Pearson's and Spearman's Rank Correlation)
+ 3.4 Simple Linear Regression
+ 3.5 Regression Lines and its Application
+ Practical: enter bivariate data into SPSS and analyze the relationship using SPSS or R; apply a simple linear regression model to the previous data.
+Unit 4: Probability (5T+7P)
+ Objectives: define probability and basic concepts; laws of probability; conditional probability; Bayes' Theorem and real-life decision-making.
+ 4.1 Introduction to Probability
+ 4.2 Definitions
+ 4.3 Laws of Probability
+ 4.4 Conditional Probability
+ 4.5 Bayes' Theorem
+ Practical: compute empirical probabilities from observed survey data in SPSS; compute conditional probabilities using cross-tabulation in SPSS.
+Unit 5: Probability Distributions (8T+4P)
+ Objectives: define and classify random variables; probability mass and density functions; mathematical expectation and variance; Binomial and Poisson distributions.
+ 5.1 Random Variables (Discrete and Continuous)
+ 5.2 Probability Mass and Density Functions
+ 5.3 Mathematical Expectation
+ 5.4 Variance
+ 5.5 Standard Probability Distributions (Binomial and Poisson)
+ Practical: analyze a discrete random variable using SPSS; verify a Binomial or Poisson distribution using real or simulated data.
+Unit 6: Statistical Inference (5T+4P)
+ Objectives: concept and importance of statistical inference; point vs interval estimation; hypothesis testing; Z and t tests.
+ 6.1 Introduction of Statistical Inference
+ 6.2 Sampling Distributions
+ 6.3 Estimation (Point and Interval)
+ 6.4 Hypothesis Testing
+ 6.5 Tests of Significance (Z and t tests)
+ Practical: one-sample hypothesis test on a population mean; estimate confidence intervals for population parameters.
+4. Instructional Techniques
+Lecture with multimedia projector, demonstration, problem solving, practical classes, discussion, brainstorming; active learning and problem-based instruction; hands-on practices; laboratory work; visual and simulation-based demonstrations; peer instruction and think-pair-share; mini-projects and design challenges; flipped classroom; continuous formative assessment.
+5. Evaluation (100 = Internal 40 + Practical/Viva 20 + Semester theory 40; pass separately)
+5.1 Internal (40): Attendance 10, Internal Exam 10, Readiness for learning 10, Lab Work/Project/Presentation 10.
+5.2 Semester exam (40): Examination Division; short answer 6 questions x 5 marks = 30; long answer 1 question x 10 marks = 10.
+5.3 Practical (20): Internal 5; External: Lab Report 5, Lab Exam 5, Viva 5.
+Recommended Books
+Johnson, R., Miller, I., & Freund, J. Miller and Freund's Probability and Statistics for Engineers, 9th Ed. Pearson (2018).
+Hogg, R. V., Tanis, E. A., & Zimmerman, D. L. Probability and Statistical Inference, 10th Ed. Pearson (2024).
+Mendenhall, W., Scheaffer, R. L., & Wackerly, D. D. (1987). Mathematical Statistics with Applications. Boston: PWS Publishers.
+Freund, J. E. (1997). Modern Elementary Statistics. New Delhi: Prentice Hall of India.
+------------------------------------------------------------------
+COURSE: Numerical Methods
+------------------------------------------------------------------
+Course Code: BCAM 233 | Theoretical + Practical | Bachelor | Credit hours: 3 | Semester: III | Teaching hours: 64 (32T + 32P)
+1. Course Description
+Principles of numerical analysis applied to problem solving: error analysis, norms and convergence criteria; solving algebraic equations by Bisection, Newton-Raphson and Muller's methods; interpolation and integration; direct and iterative methods for linear systems and ordinary differential equations. Emphasis on learning algorithms and implementing them in Python or C.
+2. General Objectives
+Explain error analysis, norms and convergence criteria; solve algebraic and transcendental equations; analyze interpolation, numerical differentiation and integration; evaluate direct and iterative methods for linear systems and ODEs; design and implement numerical algorithms in Python or C.
+3. Specific Objectives and Contents
+Unit 1: Introduction (4T+4P)
+ Objectives: basic numerical analysis and floating-point representation; types of errors; norm calculation and convergence criteria; effective computation techniques.
+ 1.1 Basic concepts of numerical analysis
+ 1.2 Floating point representation and computer arithmetic
+ 1.3 Significant digits
+ 1.4 Errors: Round-off error, Local truncation error, Global truncation error
+ 1.5 Norm calculation and convergence criteria
+ 1.6 Efficient computation
+ Practical: analyze the effect of floating-point errors on numerical results with a short Python/C program; program to compute round-off errors in a series of calculations.
+Unit 2: Computation of Roots (6T+6P)
+ Objectives: roots and linear equations graphically; bisection method; iteration method; Muller's method; Newton-Raphson.
+ 2.1 Graphical solution of equations
+ 2.2 Bisection method
+ 2.3 Iteration method
+ 2.4 Muller's method
+ 2.5 Newton-Raphson method
+ 2.6 Generalized Newton's formula for multiple roots
+ Practical: program (Python/C) to observe the number of iterations needed for accuracy; program to display the root and number of iterations in the Bisection method.
+Unit 3: Solution of Linear Algebraic Equations (6T+8P)
+ Objectives: identify linear algebraic equations; Gauss elimination; Gauss-Jordan; Jacobi and Gauss-Seidel iteration; factorization, iterative and partition methods.
+ 3.1 Gauss Central Difference formula
+ 3.2 Gauss elimination method
+ 3.3 Gauss-Jordan method
+ 3.4 Jacobi iteration method
+ 3.5 Gauss-Seidel iteration method
+ 3.6 Matrix inversion method
+ 3.7 Factorization method
+ 3.8 Iteration method
+ 3.9 Partition method
+ Practical: program to implement the Factorization method in Python/C and verify the solution; programs implementing different iteration methods and compare the number of iterations required.
+Unit 4: Interpolation with Equal and Unequal Intervals (7T+3P)
+ Objectives: forward and backward difference operators; derive and use Newton-Gregory forward/backward interpolation; Bessel's and Stirling's formulas; linear and quadratic interpolation; divided differences and their relation to ordinary differences.
+ 4.1 Newton-Gregory and Gauss: forward and backward interpolation formula
+ 4.2 Difference formula, Bessel's formula, Stirling's formula
+ 4.3 Linear, Quadratic interpolation
+ 4.4 Divided, Second divided and Newton's divided difference
+ 4.5 Relation between divided differences and ordinary differences
+ Practical: program in Python/C to automate the interpolation process.
+Unit 5: Ordinary and Partial Differential Equations (5T+5P)
+ Objectives: first-order initial value problems; Taylor series and Euler's methods for ODEs; partial differential equations using Laplace and Poisson equations.
+ 5.1 First order initial value problem
+ 5.2 Taylor Series method
+ 5.3 Euler's method
+ 5.4 Laplacian equation
+ 5.5 Poisson equations
+ Practical: implement the Taylor Series method in Python/C and compare with exact or other numerical methods; program to solve a first-order initial value problem using Euler's method.
+Unit 6: Numerical Differentiation and Integration (4T+6P)
+ Objectives: derive derivative formulas using forward and backward differences; derive general quadrature formula; Trapezoidal, Simpson's 1/3 and Simpson's 3/8 rules.
+ 6.1 Numerical differentiation: Forward, backward and central difference formula
+ 6.2 Numerical integration: General quadrature formula
+ 6.3 Trapezoidal rule
+ 6.4 Simpson's 1/3 rule
+ 6.5 Simpson's 3/8 rule
+ 6.6 Errors in quadrature formula
+ Practical: program to approximate a definite integral using the Trapezoidal Rule; programs using Simpson's 1/3 and 3/8 rules.
+4. Instructional Techniques
+Lecture with multimedia projector, demonstration, practical classes, discussion, brainstorming. Flipped classroom; peer instruction and think-pair-share; visual and simulation-based demonstrations; lecture and discussion; mini-projects and design challenges; continuous formative assessment.
+5. Evaluation
+Standard scheme (Internal 40: Attendance 10, Internal Exam 10, Readiness 10, Lab/Project/Presentation 10; semester exam 40: 6 short x 5 = 30 + 1 long x 10 = 10; practical 20).
+Recommended Books
+Kong, Q., Siauw, T., & Bayen, A. (2020). Python Programming and Numerical Methods: A Guide for Engineers and Scientists, 1st Ed. Academic Press. ISBN 9780128195499
+Chapra, S. C., & Clough, D. (2022). Applied Numerical Methods with Python for Engineers and Scientists, 1st Ed. McGraw Hill. ISBN 9781266651519
+Cheney, W., & Kincaid, D. (2007). Numerical Mathematics and Computing, 6th Ed. Brooks/Cole.
+Miles, W. Numerical Methods with Python. ISBN 978-3-11-077645-4
+------------------------------------------------------------------
+COURSE: Database Management System
+------------------------------------------------------------------
+Course Code: BCAC 234 | Theoretical + Practical | Bachelor | Credit hours: 3 | Semester: III | Teaching hours: 64 (32T + 32P)
+1. Course Description
+Fundamental database concepts: data modeling, relational database design, SQL, transaction management, database implementation, storage and indexing, security and recovery; introduction to modern database ideas, with focus on useful skills and real-life examples.
+2. General Objectives
+Understand core database and DBMS concepts; develop ER models; demonstrate SQL to manage and query databases; evaluate relational designs using normalization; explain transaction management and concurrency control; describe database security and recovery; explore modern database concepts.
+3. Specific Objectives and Contents
+Unit 1: Introduction to Database Systems (8 hrs)
+ Objectives: database fundamentals and DBMS functions; system architecture and data independence; relational, ER, object-based and semi-structured models; schemas, instances, data independence; DDL vs DML.
+ 1.1 Fundamentals of Databases
+ 1.2 Database Management Systems (DBMS)
+ 1.3 Database System Architecture
+ 1.4 Concept of Data Models (Relational, ER, Object-Based, Semi-structured)
+ 1.5 Schemas, Instances, and Data Independence
+ 1.6 Concept of Database Languages (DML, DDL)
+ Practical (case study): University case study - identify what student information a university should store; Hospital case study - identify what patient information a hospital should store.
+Unit 2: Entity-Relationship (ER) Modeling and the Relational Model (10 hrs)
+ Objectives: ER modeling (entities, attributes, relationships, cardinality); relationship types and keys; inheritance and generalization; relations, attributes, tuples, domains; primary and foreign keys and integrity rules; unary and binary relational algebra operations.
+ 2.1 ER Modeling: Definition
+ 2.2 Components of an ER Diagram, Entities and Attributes, Relationships and Cardinality
+ 2.3 Types of Relationships, Keys in ER Modeling
+ 2.4 Inheritance and Generalization in ER Models
+ 2.5 Relational Model: Relation, Attribute, Tuples, Domain
+ 2.6 Primary Key and Foreign Key Constraints
+ 2.7 Data Integrity Rules (Entity, Referential, Domain)
+ 2.8 Basic Concept of Relational Algebra (Unary and Binary)
+ Practical: draw an ER diagram (entities, attributes, relationships) for a simple university or similar case; identify primary and foreign keys in a sample table; design a relational model (relations, attributes, tuples, domains); relational algebra - simple selection and projection on a student database.
+Unit 3: Structured Query Language (SQL) (16 hrs)
+ Objectives: basic SQL queries to retrieve/filter; create, modify, delete tables with DDL; insert, update, retrieve, delete with DML; aggregate functions, GROUP BY, HAVING; joins, subqueries, set operations.
+ 3.1 SQL Fundamentals and Basic Queries
+ 3.2 Data Definition Language (Create, Alter, Drop) Commands
+ 3.3 Data Manipulation Language Commands (Insert, Update, Delete, Select)
+ 3.4 Aggregate Functions (AVG, COUNT, MIN, MAX, SUM; GROUP BY and HAVING)
+ 3.5 Join Operations, Subqueries and Set Operations
+ Practical/Lab: write basic SQL queries to retrieve, filter, sort and display records; create tables with appropriate data types and constraints; modify table structures and add/remove columns; delete tables; insert, update and delete records; calculate totals, averages, minimums, maximums and counts; group records and filter with GROUP BY and HAVING; retrieve related information from multiple tables with joins; subqueries and nested SQL; combine and compare query results with set operations.
+Unit 4: Database Design and Normalization (10 hrs)
+ Objectives: functional dependencies and types; Armstrong's axioms; candidate and primary keys; 1NF, 2NF, 3NF; 3NF vs BCNF and decomposition; analyze designs and recommend normalization.
+ 4.1 Definition of Functional Dependency (FD)
+ 4.2 Types of Functional Dependencies, Trivial vs. Non-Trivial FDs
+ 4.3 Armstrong's Axioms (Inference Rules)
+ 4.4 Finding Candidate Keys
+ 4.5 First Normal Form (1NF)
+ 4.6 Second Normal Form (2NF)
+ 4.7 Third Normal Form (3NF)
+ 4.8 Boyce-Codd Normal Form (BCNF)
+ 4.9 Comparison of 3NF and BCNF
+ 4.10 Decomposition into Normal Forms, Practical Applications of Normal Forms
+ Practical: identify FDs from student/course/enrollment records; determine candidate keys using FDs (employee and department data); convert an unnormalized relation into 1NF then 2NF by removing repeating groups and partial dependencies; normalize a relation into 3NF and BCNF by identifying transitive dependencies and decomposing.
+Unit 5: Transaction Management, Concurrency Control and Database Security (10 hrs)
+ Objectives: transactions and states; ACID properties; concurrency problems, locking and Two-Phase Locking (2PL); database security, auditing, intrusion detection; Write-Ahead Logging, checkpointing, shadow paging; failure types and recovery strategies.
+ 5.1 Definition of a Transaction and its States
+ 5.2 Concept of ACID Properties
+ 5.3 Concurrency Control
+ 5.4 Locking Mechanisms: Two-Phase Locking (2PL) Protocol
+ 5.5 Concept of Database Security
+ 5.6 Auditing and Intrusion Detection
+ 5.7 Recovery Mechanisms (Write-Ahead Logging, Checkpointing, Shadow Paging)
+ 5.8 Failure Types and Recovery Strategies
+ Practical/Case studies: transaction analysis (bank transaction states and ACID); concurrency control (simultaneous transactions, locking and 2PL in an online ticket booking system); deadlock analysis (banking transactions competing for resources, prevention methods); database security (risks, access controls, auditing, intrusion detection in a university exam database); recovery mechanisms (compare WAL, checkpointing, shadow paging in a failure scenario); failure analysis (transaction, system, storage failures and recovery strategies).
+Unit 6: Modern Database Concepts and Practice (10 hrs)
+ Objectives: distributed database concepts; fragmentation, replication, allocation; NoSQL and CAP theorem; choosing NoSQL systems; Big Data, MapReduce, HDFS.
+ 6.1 Distributed Database Concepts
+ 6.2 Data Fragmentation, Replication, and Allocation Techniques for Distributed Database Design
+ 6.3 Concept of NoSQL Systems, The CAP Theorem
+ 6.4 NoSQL based Database System
+ 6.5 Concept of Big Data: Introduction to MapReduce and Distributed File System (HDFS) in Hadoop
+ Case studies: distributed database (university with multiple campuses sharing student records); data distribution (bank with multiple branches: fragmentation, replication, allocation); NoSQL and CAP (online shopping: consistency vs availability during network failures); NoSQL systems (social media: suitable NoSQL for user profiles, posts, connections); Big Data and Hadoop (online service generating massive data: HDFS and MapReduce).
+4. Instructional Techniques
+Lecture, demonstration, practical classes, discussion, brainstorming. Hands-on lab work with Oracle, MSSQL, SQLite, MySQL, PostgreSQL, MongoDB and Python; visual demonstrations with ERDPlus, dbdiagram.io, diagrams.net; concept mapping and incremental scaffolding (fundamentals -> ER -> normalization -> SQL -> transactions -> security -> distributed DB); active learning with university, hospital, banking, e-commerce scenarios; peer instruction (FDs, candidate keys, normalization errors, concurrency problems, security risks); mini-projects (design a database for a real organization, ER diagrams, relationships, demonstrate queries); flipped classroom; continuous formative assessment (Google Forms, Kahoot!, worksheets, peer feedback, project demonstrations).
+5. Evaluation
+Standard scheme (Internal 40: Attendance 10, Internal Exam 10, Readiness 10, Lab/Project/Presentation 10; semester exam 40: 6 short x 5 = 30 + 1 long x 10 = 10; practical 20).
+6. Recommended Books
+Elmasri, R., & Navathe, S. Fundamentals of Database Systems, 7th Ed. Pearson, 2016. ISBN-13 9780133970777
+Reference: Silberschatz, A., et al. Database System Concepts. McGraw-Hill, 2011. ISBN 978-1259252983
+Ramakrishnan, R., & Gehrke, J. Database Management Systems. VGM Career Books, 2003. ISBN 978-0072465631
+Hoffer, J. A., Ramesh, V., & Topi, H. (2016). Modern Database Management. ISBN 9780133544619
+Websites: education.oracle.com, mva.microsoft.com, mysql.com, postgresql.org, mongodb.com
+------------------------------------------------------------------
+COURSE: Data Structure and Algorithm
+------------------------------------------------------------------
+Course Code: BCAC 235 | Theoretical + Practical | Bachelor | Credit hours: 3 | Semester: III | Teaching hours: 64 (32T + 32P)
+1. Course Description
+Basic concepts of data structures and algorithms: how data is organized, stored and processed efficiently. Data types, abstract data types, algorithm design techniques, algorithm analysis with Big-O, arrays, recursion and dynamic memory allocation. Linear and non-linear structures (linked lists, stacks, queues, trees, graphs); searching, sorting and hashing. Programming exercises and practical work.
+2. General Objectives
+- Understand data structures, abstract data types and algorithm design techniques.
+- Design, analyze and implement algorithms using Greedy, Divide and Conquer, Backtracking and Randomized strategies.
+- Implement linear structures (arrays, linked lists, stacks, queues) and apply them.
+- Implement recursive solutions and dynamic memory management.
+- Understand and implement non-linear structures (trees, graphs), traversals and applications.
+- Apply searching, sorting and hashing and evaluate efficiency by time complexity.
+3. Specific Objectives and Contents
+Unit 1: Introduction to Data Structures and Algorithms (3T+3P)
+ Objectives: classify data types, ADTs and data structures (linear, non-linear, static, dynamic); develop basic algorithms using Greedy, Divide and Conquer, Backtracking, Randomized; analyze time complexity with Big O.
+ 1.1 Data Type and Abstract Data Types
+ 1.2 Data Structures: Linear and Non-Linear, Static and Dynamic
+ 1.3 Algorithms: Greedy; Divide and Conquer; Backtracking; Randomized
+ 1.4 Analysis of Algorithms: Big O Notation and its Rules
+ Practical: explain data types and ADTs with examples and classify data structures (linear vs non-linear, static vs dynamic); write algorithms to find the largest number in a list and to compute the sum of numbers 1 to n, then analyze their time complexity using Big-O.
+Unit 2: Arrays and Recursion (3T+3P)
+ Objectives: arrays and dynamic memory allocation; recursion and tracing recursive calls; Factorial, GCD, Fibonacci, Tower of Hanoi.
+ 2.1 Array
+ 2.2 Dynamic Memory Allocation
+ 2.3 Introduction to Recursion: Recursive Function; Examples: Factorial, GCD, Fibonacci Series, Tower of Hanoi (TOH)
+ Practical: program to take input, display, and find largest, smallest, sum and average of array elements; dynamic memory allocation to store n numbers, display and free memory; recursive factorial and GCD; recursive Fibonacci and Tower of Hanoi.
+Unit 3: Linked Lists (4T+4P)
+ Objectives: singly, doubly, circular linked lists; traversing, searching, inserting, deleting; compare array lists and linked lists.
+ 3.1 Single Linked List: Traversing, Searching, Inserting and Deleting
+ 3.2 Doubly Linked List: Traversing, Searching, Inserting and Deleting
+ 3.3 Circular Linked List: Traversing, Searching, Inserting and Deleting
+ 3.4 Comparison of Array List and Linked List
+ Practical: programs to create and perform traversing, searching, insertion and deletion in singly, doubly and circular linked lists; compare array list and linked list on memory usage, insertion, deletion and access time.
+Unit 4: Stacks and Queues (6T+6P)
+ Objectives: stacks and queues and basic operations; implement stacks with arrays and linked lists (push/pop); stack in infix-to-postfix conversion and postfix evaluation; implement queues with arrays and linked lists (enqueue/dequeue); circular queue, deque, priority queue.
+ 4.1 Introduction to Stack: Array Implementation; Linked List Implementation
+ 4.2 Applications of Stack: Conversion from infix to postfix; Evaluation of postfix expressions
+ 4.3 Introduction to Queue: Array Implementation; Linked List Implementation
+ 4.4 Circular Queue
+ 4.5 Deque
+ 4.6 Priority Queue
+ Practical: stack using array (push, pop, display); stack using linked list; infix to postfix conversion; postfix evaluation; queue using array and linked list; circular queue, deque and priority queue with basic operations.
+Unit 5: Trees and Graphs (8T+8P)
+ Objectives: tree concepts and properties; construct/traverse binary trees (preorder, inorder, postorder) and BSTs; AVL trees and rotations; build heaps; Huffman trees and codes; directed/undirected graphs, BFS and DFS; Kruskal's MST, Dijkstra's shortest path, topological sorting.
+ 5.1 Introduction to Tree: Binary Tree (construction and traversal); Binary Search Tree; AVL Tree; Heap (building a heap); Huffman Tree (Huffman codes)
+ 5.2 Introduction to Graph: Directed and Undirected graph; Graph Traversal (BFS and DFS); Minimum Spanning Trees (Kruskal); Shortest Path (Dijkstra); Topological Sorting
+ Practical (write program too, for each):
+ - Construct a binary tree from 55, 31, 63, 22, 34, 53, 70 in the given order; write pre-order, in-order and post-order traversals.
+ - Insert 41, 24, 61, 13, 29, 48, 68 into a BST, draw the final tree, write its in-order traversal.
+ - Insert 34, 22, 39, 12, 23, 51, 7 into an AVL tree showing required rotations; write the in-order traversal.
+ - Build a Max Heap from 13, 21, 14, 31, 44; draw the heap as a binary tree; write its array representation.
+ - Construct the Huffman tree for characters A:5, B:9, C:12, D:13 and determine each Huffman code.
+ - Draw a directed and an undirected graph using five vertices A, B, C, D, E.
+ - For a graph with edges A-B, A-C, B-D, B-E, C-F, draw it and perform BFS and DFS from vertex A, writing the order of visited vertices.
+ - For a weighted graph with edges A-B(4), A-C(2), B-C(1), B-D(5), C-D(8), find the MST using Kruskal's algorithm and the shortest path from A to D using Dijkstra's algorithm.
+Unit 6: Searching, Sorting and Hashing (8T+8P)
+ Objectives: sequential and binary search; hashing and hash functions (truncation, division, folding, mid-square); hash collisions and resolution; bubble, selection, insertion, merge, quick, heap sort; efficiency analysis.
+ 6.1 Introduction to Searching: Sequential and Binary Search
+ 6.2 Hashing: Hash Function (Truncation, Division Method, Folding, Mid-Square Method); Hash Collision and Resolution Techniques
+ 6.3 Sorting Algorithms: Bubble, Selection, Insertion, Merge, Quick and Heap Sort
+ 6.4 Efficiency of Sorting and Searching Algorithms
+ Practical (write program too, for each):
+ - Given sorted list 5, 9, 12, 18, 21, 27, 33, search key 21 using sequential and binary search, show each step, compare the number of comparisons.
+ - For keys 23, 45, 12, 67, 34 construct hash tables (table size 10) using Division, Truncation, Folding and Mid-Square methods; show the hash address from each.
+ - Insert keys 12, 22, 32, 42 into a hash table of size 10 using h(k) = k mod 10 and resolve collisions using Linear Probing.
+ - Sort 29, 10, 14, 37, 13 using Bubble, Selection and Insertion sort, showing major steps until sorted.
+ - Arrange 38, 27, 43, 3, 9, 82, 10 using Merge, Quick and Heap sort; briefly compare efficiency (time complexity) of the sorting and searching algorithms.
+4. Instructional Techniques
+Lecture with multimedia projector, demonstration, practical classes, discussion, brainstorming. Active learning and problem-based instruction; hands-on laboratory work; visual and simulation-based demonstrations; concept mapping and incremental scaffolding; peer instruction and think-pair-share; mini-projects and design challenges; flipped classroom; continuous formative assessment.
+5. Evaluation
+Standard scheme (Internal 40: Attendance 10, Internal Exam 10, Readiness 10, Lab/Project/Presentation 10; semester exam 40 by Examination Division, Dean office: 6 short x 5 = 30 + 1 long x 10 = 10; practical 20).
+Recommended Books
+Freeman, E., & Robson, E. (2026). Head First Algorithms and Data Structures: A Learner's Guide to the Foundations of Computing. O'Reilly Media.
+Srivastava, S. K., & Srivastava, D. (2025). Comprehensive Data Structures and Algorithms in Java: Learn Fundamentals with 500+ Code Samples and Problems. BPB Publication.
+Smith, W. (2024). Data Structure and Algorithms in Java: From Basics to Expert Proficiency. HiTex Press.
+Wengrow, J. (2020). A Common-Sense Guide to Data Structures and Algorithms: Level-up Your Core Programming Skills (2nd Ed.). O'Reilly.
+Lafore, R. (2002). Data Structures & Algorithms in Java. Sams.
+=== END OF SYLLABUS === this is the syllabus for all three sems and each units now u can do my previous command to extend notes with more context now
